@@ -1,0 +1,54 @@
+{
+ "method": "Qwen2.5-0.5B-Instruct",
+ "seed": 44,
+ "updates": 801,
+ "params": 494032768,
+ "train_tokens": 2698554,
+ "dev_depth": 1,
+ "history": [
+  {
+   "epoch": 1,
+   "layer_tokens": 64933608,
+   "loss": 1.5475038141184232,
+   "dev": {
+    "correct": 843,
+    "n": 1562,
+    "pct": 53.9693,
+    "nll": 1.085357,
+    "brier": 0.579879
+   },
+   "seconds": 62.741,
+   "peak": 16.693
+  },
+  {
+   "epoch": 2,
+   "layer_tokens": 64933608,
+   "loss": 0.7026498458889988,
+   "dev": {
+    "correct": 931,
+    "n": 1562,
+    "pct": 59.6031,
+    "nll": 1.078905,
+    "brier": 0.552535
+   },
+   "seconds": 60.384,
+   "peak": 16.693
+  },
+  {
+   "epoch": 3,
+   "layer_tokens": 64933608,
+   "loss": 0.17025444261040326,
+   "dev": {
+    "correct": 946,
+    "n": 1562,
+    "pct": 60.5634,
+    "nll": 1.491574,
+    "brier": 0.622255
+   },
+   "seconds": 62.33,
+   "peak": 16.693
+  }
+ ],
+ "physical_gpu": 7,
+ "chosen": 3
+}

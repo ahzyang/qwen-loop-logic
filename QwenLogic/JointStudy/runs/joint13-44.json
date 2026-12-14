@@ -1,0 +1,76 @@
+{
+ "method": "joint13",
+ "seed": 44,
+ "updates": 801,
+ "params": 596049920,
+ "max_initial_diff": 0.0,
+ "train_tokens": 2492412,
+ "dev_depth": 3,
+ "history": [
+  {
+   "epoch": 1,
+   "layer_tokens": 167461475,
+   "loss": 1.4341458951839023,
+   "dev": {
+    "correct": 919,
+    "n": 1562,
+    "pct": 58.8348,
+    "nll": 0.965987,
+    "brier": 0.5177
+   },
+   "dev1": {
+    "correct": 927,
+    "n": 1562,
+    "pct": 59.347,
+    "nll": 0.969591,
+    "brier": 0.5188
+   },
+   "seconds": 212.976,
+   "peak": 23.771
+  },
+  {
+   "epoch": 2,
+   "layer_tokens": 167461475,
+   "loss": 0.46330054608898236,
+   "dev": {
+    "correct": 1010,
+    "n": 1562,
+    "pct": 64.6607,
+    "nll": 1.048384,
+    "brier": 0.523245
+   },
+   "dev1": {
+    "correct": 994,
+    "n": 1562,
+    "pct": 63.6364,
+    "nll": 1.090645,
+    "brier": 0.540089
+   },
+   "seconds": 211.199,
+   "peak": 23.771
+  },
+  {
+   "epoch": 3,
+   "layer_tokens": 167461475,
+   "loss": 0.11832644037734001,
+   "dev": {
+    "correct": 1008,
+    "n": 1562,
+    "pct": 64.5326,
+    "nll": 1.783484,
+    "brier": 0.620907
+   },
+   "dev1": {
+    "correct": 998,
+    "n": 1562,
+    "pct": 63.8924,
+    "nll": 1.831986,
+    "brier": 0.633282
+   },
+   "seconds": 211.687,
+   "peak": 23.771
+  }
+ ],
+ "physical_gpu": 2,
+ "chosen": 2
+}

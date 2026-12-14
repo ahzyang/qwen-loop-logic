@@ -1,6 +1,6 @@
 # 数据、复核与重训
 
-[项目首页](README.md) · [LoopLab 实验报告](QwenLogic/LoopLab/README.md) · [按模型列出的全部结果](QwenLogic/LoopLab/tables.md)
+[项目首页](README.md) · [JointStudy 最新复验](QwenLogic/JointStudy/README.md) · [LoopLab 实验报告](QwenLogic/LoopLab/README.md) · [上轮结果](QwenLogic/LoopLab/tables.md)
 
 ## 1. 用电脑复核已有结果
 
@@ -12,7 +12,7 @@ python -m pip install -r requirements.txt
 python verify_results.py --full
 ```
 
-第一条只使用 Python 标准库，逐题对齐题号、答案、随机种子和模型预测，复算 LoopLab 的准确率，并核对三步相对两种基线改对和改错的题数。完整检查增加 NumPy，依次复核以下记录。请保持 Python 断言开启。
+第一条只使用 Python 标准库，逐题对齐题号、答案、随机种子和模型预测，复算 LoopLab、JointStudy 的准确率，并核对改对和改错的题数。完整检查增加 NumPy，依次复核以下记录。请保持 Python 断言开启。
 
 | 阶段 | 检查脚本 | 检查内容 |
 | --- | --- | --- |
@@ -20,6 +20,7 @@ python verify_results.py --full
 | DepthStudy | [check_outputs.py](QwenLogic/DepthStudy/check_outputs.py) | 逐题 CSV、两类循环的八步输出和停止位置 |
 | RecurStudy | [check.py](QwenLogic/RecurStudy/check.py) | 73,230 行预测、冻结权重首遍一致性、分数、退出概率与文件散列 |
 | LoopLab | [verify.py](QwenLogic/LoopLab/verify.py) | 17,718 行预测、训练预算、各出口选项、停止策略、三步配对区间与文件散列 |
+| JointStudy | [report.py](QwenLogic/JointStudy/report.py) | 19,140 行预测、开发集选模、外部模型、换序分数与配对区间 |
 
 查看结果时以 [predictions.csv](QwenLogic/LoopLab/predictions.csv) 的 `split + id + seed` 定位一道题的一次训练。每个划分内，种子 42、43、44 对应同一批问题的重复测量。总行数包含开发集和所有评测集，不能当作独立测试题数。
 
@@ -74,7 +75,7 @@ python LoopLab/verify.py --raw
 
 ## 4. 训练和协作
 
-原实验在 Linux 上使用 Python 3.10.20、PyTorch 2.11.0+cu128、Transformers 5.16.1、NumPy 2.2.6。训练依赖单独准备，模型下载脚本还需要 curl。共享训练机的实验限定物理 GPU 2 和 6，每个训练进程占用其中一张。请使用 [run_on_card.py](QwenLogic/RecurStudy/run_on_card.py) 启动训练。
+原实验在 Linux 上使用 Python 3.10.20、PyTorch 2.11.0+cu128、Transformers 5.16.1、NumPy 2.2.6。训练依赖单独准备，模型下载脚本还需要 curl。**本轮仅用物理 GPU 2 和 7。** [JointStudy 重训流程](QwenLogic/JointStudy/README.md)包含新增留出题、两种外部权重和换序实验，直接通过本轮的 device.py 选择物理卡。历史 [run_on_card.py](QwenLogic/RecurStudy/run_on_card.py) 只支持 2 和 6，如需按历史流程重建输入，本轮仅使用两套配置都允许的物理卡 2。
 
 1. 研究选项顺序或 LoRA 覆盖范围时，按[初步实验](QwenLogic/README.md)和 [DepthStudy](QwenLogic/DepthStudy/README.md) 操作。
 2. 复现本轮结果时，按 [RecurStudy 重训说明](QwenLogic/RecurStudy/reproduce.md) 生成千问缓存、LoRA 与全参单遍检查点，再按 [LoopLab 重训说明](QwenLogic/LoopLab/reproduce.md) 训练阻尼循环、外挂模块和退出策略。重训会写入同名目录，请保留历史快照。
