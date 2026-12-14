@@ -1,0 +1,1347 @@
+{
+ "n": 222,
+ "candidates": 870,
+ "reference": 23626,
+ "excluded": {
+  "media_group_or_doubt": 275,
+  "incomplete": 5,
+  "keys_disagree": 2,
+  "duplicate_or_near": 366
+ },
+ "sha256": "1c88716fe93e2012789754c9eabe672307930cecbf291d90ae51d9df0268e08f",
+ "corroborated": 27,
+ "items": [
+  {
+   "id": "exam-fd4209713aeb971",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-3fb698d6f58bd21",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-574b9209da0c6ea",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-43fc4f520eaa6cd",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-6678c925d70318c",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-9d65a8f6a0308c2",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-32e6798d1c01f83",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-01357cff17a0468",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-db89ddd347661ae",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-bee36822dafa534",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-3c58973e087bc5a",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-8586eed52cc50bc",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-78c40a0bc5fbdcf",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-3029777f202dd84",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-21f75baa0d1ccdc",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-886292dad948819",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-4607ddd000dfc21",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-bd9e0cb55cb64ab",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-d5ca21b04f75c82",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-e698e401d190df5",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-b5c80ea018b1281",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-f59e61b00eb2466",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-fe1d3f1a171b769",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-4e34ec44d49c0f4",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-060dd667297fa06",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-68c80e9ae099971",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-3643527dc7cab12",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-67b00e3efd8e6ba",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-450cb98e4bb8f5e",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-12340abe4d1543a",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-2ce6f2b278c4def",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": true
+  },
+  {
+   "id": "exam-d18a159c07c89d2",
+   "year": 2025,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-1f9f77add1a1663",
+   "year": 2025,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-fe7bb5f6a82ccd2",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": true
+  },
+  {
+   "id": "exam-de1fd675b98cc0c",
+   "year": 2025,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-262d7d9be658a30",
+   "year": 2025,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-7510c37227578b1",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": true
+  },
+  {
+   "id": "exam-8b0b211d4b40c23",
+   "year": 2025,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-3c08bef7449105f",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-0aa2587cb52c000",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-dec1d91cb43b3c9",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-53a63df62f80be7",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-c952433e84e87b4",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-df37d1420543e0a",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-7d005c98fee328c",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-db513f684af96d1",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-fe58627e0f8859f",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-427c9658a8f2811",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-954de87716719fe",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-da9f97c97bac740",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-f659946b3139068",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-1bb39feae80da4c",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-e6eef500ca5710f",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-5450d9f237bc230",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-dce60c80b1c8708",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-de7e227f614090d",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-5425bc219ce8e0f",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-2e8f22c51464ad9",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-7a39189aaba0648",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-cbcfaf1be196ec9",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-2f54b5903634cd4",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-3ddefdf1f60c21c",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-0cbd7dcda45ec5c",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-c8b25ced7d46071",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-4c0ef57cdea93f6",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-c3795e429dc4706",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-1739d8049e802dd",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-9bc9e1a30c01c47",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-a752fed54b251dc",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-40ac7cde5c49f44",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-cc90b12a1cfd163",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-786e19759a9ed7b",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-6a34f035e344f77",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-bc5a3a144cd995b",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-e06f746b34b7d84",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-8e5028d64dd6de6",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-5da598107c50098",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-888247d5dc1a4a2",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-c6f5e7fa7a083b1",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-0779f49b24451b1",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-e47dae116f7931b",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-0b7ee4bff79a863",
+   "year": 2024,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-f07191265be6d0e",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-55ee2c055d39c42",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-70331545af43155",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-5f626fba784065a",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-32457825643cf41",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-5167305a2ad0ef2",
+   "year": 2024,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-dcd0dbab41df517",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-b358a41f5045c44",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-d1629f076ae9158",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-42592c0579d19c9",
+   "year": 2024,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-acaba570adcb28b",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-93ca4c2e6ff3eac",
+   "year": 2024,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-fcbc00870c333ee",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-402ae23ca61be54",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-9769f1ca663aded",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-53b9df97b7cb344",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-1fb3c8db6a938ca",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-65f9053cbca82a1",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-71a661cdb8eefe7",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-cbf504f00b80620",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-04e480af0b7a3e7",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-f3f0c375595ebf4",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-9f0adfecfa41cfe",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-d16a106f5024440",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-cb5089c5c1ad0f9",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-722cb49a81457e2",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-70ca56d60e4825d",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-2e45b9683c14563",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-92e0205848b2f1a",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-2ff0fa296fcf121",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-62135a57b2f1550",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-00ffe2fa1c676e9",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-610384cc36b1be1",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-397c57a90ae962c",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-898a37d7c52985d",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-76ab539b11f71e2",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-e2ee80b36db3d23",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-a20ae33dd74bee9",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-02ffe40a8eebe8a",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-3ff7378d9a9ad78",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-28242426570f0e8",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-1033549c11df21a",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-fbb0884cb8a6838",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-5b066f2480390d3",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-2cc6ba050b16fb1",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-6daa91e93daa815",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-b942017b8fc1854",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-21233acd825d742",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-d8cc3b0674cb930",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": true
+  },
+  {
+   "id": "exam-3bf50cfd4ede336",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": true
+  },
+  {
+   "id": "exam-98573f6171d7e44",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-10a4ea71a24a422",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": true
+  },
+  {
+   "id": "exam-25d62f77061aebb",
+   "year": 2026,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-bb382860a6ddee3",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-1681ba2a78e8e0c",
+   "year": 2024,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-7d0217a9e990f54",
+   "year": 2024,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-bc83818829655f3",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": true
+  },
+  {
+   "id": "exam-6fc97ea06ef3972",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": true
+  },
+  {
+   "id": "exam-22f13c7b4790cab",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": true
+  },
+  {
+   "id": "exam-4af59e1f3771420",
+   "year": 2024,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-a99671cd804a798",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": true
+  },
+  {
+   "id": "exam-b6229b27b857303",
+   "year": 2024,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-76c9871de5e808c",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": true
+  },
+  {
+   "id": "exam-f4f318e622c2676",
+   "year": 2024,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-e21a828c292c09a",
+   "year": 2024,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-2a7923da1ac8808",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-016a006b11b5850",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-807f929bfcb0d1f",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-6e931ec2aa2d7ec",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-ab63604405f6a06",
+   "year": 2024,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-52514b6fadd691e",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-e8a3128b848ae8b",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-08e0b2d95246557",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-2251c75b2249e77",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-ecb862f9e0f0324",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-2935d111c14c144",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-3b207d588a6a7ce",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-b73c2377c90ea61",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-a7538dbfc1db453",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-c55c6674c02090c",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-59884b9781c7f1f",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-c013a8987f09ca2",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-2c76487cd61b7a3",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-18cc91ad88b7ae1",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": true
+  },
+  {
+   "id": "exam-3fbafba6ca736c2",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-8821f5d5a6aad85",
+   "year": 2026,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-60712ec91c02c47",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": true
+  },
+  {
+   "id": "exam-ba764d13d8f96f6",
+   "year": 2026,
+   "kind": "other",
+   "key_match": true
+  },
+  {
+   "id": "exam-1891907411c3f2d",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-3da575750e78eda",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": true
+  },
+  {
+   "id": "exam-de849900c67f1bc",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": true
+  },
+  {
+   "id": "exam-9d8387001b49efa",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-395e3a7b42d1b6c",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-d1f92466c23e917",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-d674656dcf55913",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-8deb2b3f1c20d7c",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-98b7a0c3054be1c",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-19c09822c9783ba",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-234056c61d8d491",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-9c08208f470bfe6",
+   "year": 2025,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-1ba4b844e7aeef1",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-24b85117448e0f5",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-74533f31a27bea0",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-b22a73ed0156244",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-1ab47e844bb837c",
+   "year": 2026,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-0ffa2f37c46595c",
+   "year": 2026,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-c201addaee7fd4b",
+   "year": 2026,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-f0255d5aeccc292",
+   "year": 2024,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-d0945ff5a39d368",
+   "year": 2024,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-0a11bebe0ef8dcd",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-13685ac751e9040",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-77a7d1f6828c329",
+   "year": 2025,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-a47ec2172ed51a5",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-349025f77d16403",
+   "year": 2025,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-e0d7fd2581326f7",
+   "year": 2022,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-74e39f87d21270e",
+   "year": 2024,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-d18faa6a1dda141",
+   "year": 2023,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-d8a260a75088f45",
+   "year": 2024,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-ba4d8091f525bb8",
+   "year": 2022,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-143f0a8ca396ca5",
+   "year": 2022,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-1ed8295f8df580c",
+   "year": 2022,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-4a7c4d33c3c919a",
+   "year": 2022,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-e59a9752b42aa2b",
+   "year": 2022,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-dd10acf5a544994",
+   "year": 2022,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-be3e635ec4ad745",
+   "year": 2022,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-23b9586c168bf91",
+   "year": 2022,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-bedefa7ce09c9df",
+   "year": 2022,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-6fe631b3a0d3d65",
+   "year": 2022,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-1fa85871dcc8bfa",
+   "year": 2022,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-1d1aba2604db2f6",
+   "year": 2022,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-bee1955b2945e1e",
+   "year": 2022,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-e0d234325939a97",
+   "year": 2022,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-dd430f3d0436c22",
+   "year": 2022,
+   "kind": "weaken",
+   "key_match": false
+  },
+  {
+   "id": "exam-0f5c606ad75a544",
+   "year": 2023,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-90539dd0f455751",
+   "year": 2023,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-b2377d027cff341",
+   "year": 2023,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-685ace6c2a0a4ba",
+   "year": 2023,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-203b95da29a5d21",
+   "year": 2023,
+   "kind": "other",
+   "key_match": false
+  },
+  {
+   "id": "exam-187d511d34bd27d",
+   "year": 2023,
+   "kind": "strengthen",
+   "key_match": false
+  },
+  {
+   "id": "exam-d1fe8f708d84e4f",
+   "year": 2023,
+   "kind": "other",
+   "key_match": false
+  }
+ ]
+}
