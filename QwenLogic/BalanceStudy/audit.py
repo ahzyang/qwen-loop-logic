@@ -79,7 +79,7 @@ def comparisons(events,pairs,groups):
     for r,bounds in zip(out.values(),ci):r['ci95']=bounds
     return out
 
-def training():
+def training(control=False):
     results={};dev={}
     for k in (1,3):
         details=[]
@@ -105,6 +105,25 @@ def training():
         results['k'+str(k)]=dict(details=details,mean_seconds=round(float(np.mean([r['seconds'] for r in details])),3),
                                    peak_gib=max(r['peak_gib'] for r in details))
     results['matched_epoch_hashes']=9
+    if control:
+        details=[]
+        for s in SEEDS:
+            ref=read(RUN/f'k1-{s}.json')
+            x=read(RUN/f'noaug-{s}.json')
+            assert x['k']==1 and x['params']==596049920 and x['seed']==s
+            assert x['initial_gap']==ref['initial_gap'] and x['chosen']==3 and x['physical_gpu'] in (2,7)
+            assert len(x['history'])==3
+            for src,r in zip(ref['history'],x['history']):
+                p=r['plan']
+                assert p['changed']==0 and p['updates']==267 and src['step']==r['step']
+                assert src['plan']['sha256']==p['paired_augmented_sha256']
+                assert src['plan']['microbatches']==p['microbatches']
+            dev[0,s]=x['history'][-1]['dev']['correct']
+            details.append(dict(seed=s,physical_gpu=x['physical_gpu'],dev_pct=[h['dev']['pct'] for h in x['history']],
+                          seconds=round(sum(h['seconds'] for h in x['history']),3),
+                          peak_gib=max(h['peak_gib'] for h in x['history'])))
+        results['noaug']=dict(details=details,mean_seconds=round(float(np.mean([r['seconds'] for r in details])),3),
+                              peak_gib=max(r['peak_gib'] for r in details))
     return results,dev
 
 def diagnostics(rows,split,y,seed,last):
@@ -146,7 +165,7 @@ def diagnostics(rows,split,y,seed,last):
         gates['live']=route
     return result,gates
 
-def evaluate(split,rows,dev,extra):
+def evaluate(split,rows,dev,extra,control):
     y=np.array([r[1] for r in rows]);groups=np.array([r[2] for r in rows])
     assert len({r[0] for r in rows})==len(y) and set(y.tolist())<={0,1,2,3}
     vals=defaultdict(list);stages=defaultdict(list);rot=defaultdict(list)
@@ -158,6 +177,13 @@ def evaluate(split,rows,dev,extra):
                 assert dev[k,s]==int((logits.argmax(-1)==y).sum())
         out=dict(single=a[:,0].argmax(-1),singleK3=a[:,1].argmax(-1),
                  loopK1=b[:,0].argmax(-1),loop=b[:,1].argmax(-1))
+        if control:
+            ref=load(RUN,f'noaug-{s}',split,rows,1)[:,0]
+            out['noaug']=ref.argmax(-1)
+            if split=='dev':assert (out['noaug']==y).sum()==dev[0,s]
+            if split=='test':
+                shifts=[load(RUN,f'noaug-{s}',f'rot{j}',rows,1)[:,0] for j in [1,2,3]]
+                rot['noaug'].append(np.stack([ref]+shifts))
         if split in ('dev','test'):
             out.update(loopK2=b[:,2].argmax(-1),loopK4=b[:,3].argmax(-1))
         if split!='exam':
@@ -171,6 +197,10 @@ def evaluate(split,rows,dev,extra):
             for key,k,z in [('single',1,a[:,0]),('loop',3,b[:,1])]:
                 seq=np.stack([z]+[load(RUN,f'k{k}-{s}',f'rot{j}',rows,1)[:,0] for j in (1,2,3)])
                 rot[key].append(seq)
+            # Historical control uses the same rows and shifts but differs in microbatch size.
+            prev=load(LAB/'runs',f'one-{s}',split,rows,1)[:,0]
+            prior=[load(JOINT/'runs',f'rot{j}-one-{s}',split,rows,1)[:,0] for j in (1,2,3)]
+            rot['prior1'].append(np.stack([prev]+prior))
             selected=sorted(range(len(y)),key=lambda j:hashlib.sha256(rows[j][0].encode()).digest())[:round(len(y)*5/7)]
             mix=a[:,0].copy()
             mix[selected]=(mix[selected]+rot['single'][-1][2,selected])*.5
@@ -185,6 +215,7 @@ def evaluate(split,rows,dev,extra):
     res=dict(n=len(y),stems=len(np.unique(groups)),metrics={k:acc(v) for k,v in hit.items()})
     pairs=[('loop','single'),('loop','loopK1'),('singleK3','single'),('loop','singleK3')]
     if 'prior1' in hit:pairs.extend([('single','prior1'),('loop','priorJoint')])
+    if control:pairs.append(('single','noaug'))
     if split in ('test','dev'):pairs.extend([('loop','loopK2'),('loopK4','loop')])
     if extra:
         pairs.extend([('corrected','loop'),('corrected','single'),('soft','loop'),('hard','loop'),('soft','hard'),
@@ -214,6 +245,10 @@ def evaluate(split,rows,dev,extra):
             res['orders'][key]={'by_order_pct':(ok.mean((0,2))*100).round(4).tolist(),
                                  **{tag:round(float(v.mean()*100),4) for tag,v in events.items()}}
         pairs += [('loop_'+t,'single_'+t) for t in ['mean','consistent','all','ensemble']]
+        pairs += [('single_'+t,'prior1_'+t) for t in ['mean','consistent','all','ensemble']]
+        if control:
+            pairs += [('single_'+t,'noaug_'+t) for t in ['mean','consistent','all','ensemble']]
+            pairs += [('noaug_mean','noaug')]
         pairs += [('loop_mean','loop'),('single_mean','single')]
     if split=='exam':
         if extra:
@@ -229,12 +264,12 @@ def evaluate(split,rows,dev,extra):
     res['paired']=comparisons(hit,pairs,groups)
     return res,vals,{k:np.stack(t) for k,t in stages.items()}
 
-def audit(extra=True):
+def audit(extra=True,control=True):
     out=dict(seeds=list(SEEDS),bootstrap=dict(seed=62194,replicates=10000,unit='stem'),datasets={})
-    out['training'],dev=training()
+    out['training'],dev=training(control)
     buffer=[]
     for split,rows in dataset_index().items():
-        d,vals,stages=evaluate(split,rows,dev,extra)
+        d,vals,stages=evaluate(split,rows,dev,extra,control)
         out['datasets'][split]=d
         m=d['metrics'];p=d['paired']['loop-single']
         print(split,d['n'],m['single']['pct'],m['loop']['pct'],p['pp'],p['ci95'],p['net'],flush=True)
@@ -261,7 +296,7 @@ if __name__=='__main__':
     cli.add_argument('--main-only',action='store_true')
     ns=cli.parse_args()
     if not __debug__:raise ValueError('Keep assertions enabled')
-    results,rows=audit(not ns.main_only)
+    results,rows=audit(not ns.main_only,not ns.main_only)
     if not ns.main_only:
         metrics=ROOT/'summary.json'; pred=ROOT/'predictions.csv'
         if ns.write:

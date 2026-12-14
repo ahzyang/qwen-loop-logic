@@ -1,6 +1,6 @@
 # 数据、复核与重训
 
-[项目首页](README.md) · [JointStudy 最新复验](QwenLogic/JointStudy/README.md) · [LoopLab 实验报告](QwenLogic/LoopLab/README.md) · [上轮结果](QwenLogic/LoopLab/tables.md)
+[项目首页](README.md) · [选项增强配对实验](QwenLogic/BalanceStudy/README.md) · [JointStudy 外部对标](QwenLogic/JointStudy/README.md) · [LoopLab 实验报告](QwenLogic/LoopLab/README.md)
 
 ## 1. 用电脑复核已有结果
 
@@ -12,7 +12,7 @@ python -m pip install -r requirements.txt
 python verify_results.py --full
 ```
 
-第一条只使用 Python 标准库，逐题对齐题号、答案、随机种子和模型预测，复算 LoopLab、JointStudy 的准确率，并核对改对和改错的题数。完整检查增加 NumPy，依次复核以下记录。请保持 Python 断言开启。
+第一条只使用 Python 标准库，逐题对齐题号、答案、随机种子和模型预测，复算 LoopLab、JointStudy 和 BalanceStudy 的准确率，并核对改对和改错的题数。完整检查增加 NumPy，依次复核以下记录。请保持 Python 断言开启。
 
 | 阶段 | 检查脚本 | 检查内容 |
 | --- | --- | --- |
@@ -21,6 +21,7 @@ python verify_results.py --full
 | RecurStudy | [check.py](QwenLogic/RecurStudy/check.py) | 73,230 行预测、冻结权重首遍一致性、分数、退出概率与文件散列 |
 | LoopLab | [verify.py](QwenLogic/LoopLab/verify.py) | 17,718 行预测、训练预算、各出口选项、停止策略、三步配对区间与文件散列 |
 | JointStudy | [report.py](QwenLogic/JointStudy/report.py) | 19,140 行预测、开发集选模、外部模型、换序分数与配对区间 |
+| BalanceStudy | [audit.py](QwenLogic/BalanceStudy/audit.py) | 14,907 行预测、九对训练日程、交叉步数、状态修正、提前停止与题干聚类区间 |
 
 查看结果时以 [predictions.csv](QwenLogic/LoopLab/predictions.csv) 的 `split + id + seed` 定位一道题的一次训练。每个划分内，种子 42、43、44 对应同一批问题的重复测量。总行数包含开发集和所有评测集，不能当作独立测试题数。
 
@@ -74,6 +75,8 @@ python LoopLab/verify.py --raw
 `--raw` 额外核对源数据分组、两个新增划分的 SHA-256 和交叉去重。逻辑划分名 `aux` 保持不变，公开版将其磁盘文件命名为 `aux_train.json` 和 `aux_train.npz`，兼容 Windows 保留名规则。
 
 ## 4. 训练和协作
+
+最新实验请从 [BalanceStudy 复现说明](QwenLogic/BalanceStudy/REPRODUCE.md) 开始，包含独立的近年公考题单、数据散列和评测流程。
 
 原实验在 Linux 上使用 Python 3.10.20、PyTorch 2.11.0+cu128、Transformers 5.16.1、NumPy 2.2.6。训练依赖单独准备，模型下载脚本还需要 curl。**本轮仅用物理 GPU 2 和 7。** [JointStudy 重训流程](QwenLogic/JointStudy/README.md)包含新增留出题、两种外部权重和换序实验，直接通过本轮的 device.py 选择物理卡。历史 [run_on_card.py](QwenLogic/RecurStudy/run_on_card.py) 只支持 2 和 6，如需按历史流程重建输入，本轮仅使用两套配置都允许的物理卡 2。
 

@@ -1,0 +1,100 @@
+{
+ "name": "k3-43",
+ "seed": 43,
+ "k": 3,
+ "params": 596049920,
+ "physical_gpu": 2,
+ "initial_gap": 0.0,
+ "micro": 4100,
+ "torch": "2.11.0+cu128",
+ "history": [
+  {
+   "ep": 1,
+   "step": 267,
+   "plan": {
+    "sha256": "0d185b65353110b7f338f6206e14f9d7bd546bf11392d208e6889908a16e760d",
+    "protected": 25,
+    "changed": 11599,
+    "positions": [
+     3029,
+     3057,
+     3043,
+     2997
+    ],
+    "tokens": 2491768,
+    "padded": 2502693,
+    "microbatches": 799,
+    "updates": 267
+   },
+   "dev": {
+    "correct": 941,
+    "n": 1562,
+    "pct": 60.2433,
+    "nll": 0.98136,
+    "brier": 0.519828
+   },
+   "loss": 1.4076313,
+   "seconds": 145.433,
+   "peak_gib": 22.435
+  },
+  {
+   "ep": 2,
+   "step": 534,
+   "plan": {
+    "sha256": "e85fe31def5d9249fe78ef83c745376fd98c9ad362668f42434012f0a23a75ef",
+    "protected": 25,
+    "changed": 11609,
+    "positions": [
+     3051,
+     3044,
+     3000,
+     3031
+    ],
+    "tokens": 2491822,
+    "padded": 2502968,
+    "microbatches": 799,
+    "updates": 267
+   },
+   "dev": {
+    "correct": 975,
+    "n": 1562,
+    "pct": 62.42,
+    "nll": 1.050555,
+    "brier": 0.530059
+   },
+   "loss": 0.5682649,
+   "seconds": 140.654,
+   "peak_gib": 22.435
+  },
+  {
+   "ep": 3,
+   "step": 801,
+   "plan": {
+    "sha256": "2f025b40e28e22ac7cd35e6f0e479850b59415c3e70669ed858fd0d2ae82dc4a",
+    "protected": 25,
+    "changed": 11525,
+    "positions": [
+     3038,
+     3001,
+     3034,
+     3053
+    ],
+    "tokens": 2491816,
+    "padded": 2503317,
+    "microbatches": 799,
+    "updates": 267
+   },
+   "dev": {
+    "correct": 978,
+    "n": 1562,
+    "pct": 62.612,
+    "nll": 1.547578,
+    "brier": 0.619723
+   },
+   "loss": 0.1856848,
+   "seconds": 140.707,
+   "peak_gib": 22.435
+  }
+ ],
+ "chosen": 3
+}

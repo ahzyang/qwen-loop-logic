@@ -1,0 +1,103 @@
+{
+ "name": "noaug-43",
+ "seed": 43,
+ "k": 1,
+ "params": 596049920,
+ "physical_gpu": 7,
+ "initial_gap": 0.0,
+ "micro": 4100,
+ "torch": "2.11.0+cu128",
+ "history": [
+  {
+   "ep": 1,
+   "step": 267,
+   "plan": {
+    "sha256": "3e3311ac6cc69a9961a7ea42427ad260fd309521c6f1eb38416b692fd1b9cdac",
+    "protected": 25,
+    "changed": 0,
+    "positions": [
+     2718,
+     3002,
+     3191,
+     3215
+    ],
+    "tokens": 2492412,
+    "padded": 2499425,
+    "microbatches": 799,
+    "updates": 267,
+    "paired_augmented_sha256": "0d185b65353110b7f338f6206e14f9d7bd546bf11392d208e6889908a16e760d"
+   },
+   "dev": {
+    "correct": 955,
+    "n": 1562,
+    "pct": 61.1396,
+    "nll": 0.974733,
+    "brier": 0.516988
+   },
+   "loss": 1.4190635,
+   "seconds": 86.701,
+   "peak_gib": 16.948
+  },
+  {
+   "ep": 2,
+   "step": 534,
+   "plan": {
+    "sha256": "86f7b4b7b96354b91d06b593429c3e8c47495e31816422dfa40f4c62d5da17d0",
+    "protected": 25,
+    "changed": 0,
+    "positions": [
+     2718,
+     3002,
+     3191,
+     3215
+    ],
+    "tokens": 2492412,
+    "padded": 2499425,
+    "microbatches": 799,
+    "updates": 267,
+    "paired_augmented_sha256": "e85fe31def5d9249fe78ef83c745376fd98c9ad362668f42434012f0a23a75ef"
+   },
+   "dev": {
+    "correct": 979,
+    "n": 1562,
+    "pct": 62.6761,
+    "nll": 1.063814,
+    "brier": 0.531559
+   },
+   "loss": 0.4745717,
+   "seconds": 84.764,
+   "peak_gib": 16.948
+  },
+  {
+   "ep": 3,
+   "step": 801,
+   "plan": {
+    "sha256": "041505d5d06d55734e85be62e775b24cdf994096bc9cc487f72db3196dc39d3a",
+    "protected": 25,
+    "changed": 0,
+    "positions": [
+     2718,
+     3002,
+     3191,
+     3215
+    ],
+    "tokens": 2492412,
+    "padded": 2499425,
+    "microbatches": 799,
+    "updates": 267,
+    "paired_augmented_sha256": "2f025b40e28e22ac7cd35e6f0e479850b59415c3e70669ed858fd0d2ae82dc4a"
+   },
+   "dev": {
+    "correct": 994,
+    "n": 1562,
+    "pct": 63.6364,
+    "nll": 1.864042,
+    "brier": 0.631741
+   },
+   "loss": 0.1129539,
+   "seconds": 84.878,
+   "peak_gib": 16.948
+  }
+ ],
+ "chosen": 3
+}

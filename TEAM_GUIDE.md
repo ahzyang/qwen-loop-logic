@@ -10,9 +10,9 @@
 
 ## 1. 先看懂我们在比什么
 
-最新的 [JointStudy 三步复验与公开成绩对照](QwenLogic/JointStudy/README.md)中，Qwen2.5-0.5B-Instruct 单遍为 60.31%，Qwen3-0.6B 独立单遍为 62.32%，联合训练的三步为 62.65%。三步相对独立单遍高 0.33 个百分点，95% 配对区间为 −0.85 至 +1.57。尚未证实循环的稳定收益，也没有足够依据声明同规模 SOTA。
+最新的 [BalanceStudy 选项增强实验](QwenLogic/BalanceStudy/README.md)控制了模型参数、训练顺序、输入、损失和更新次数。打开[本轮逐题记录](QwenLogic/BalanceStudy/predictions.csv)，用 `split = test` 和相同的 `seed` 比较独立单遍 `single` 与独立三步 `loop`。再用 `split = exam` 看 222 道新题上的表现。公开模型对标见 [JointStudy](QwenLogic/JointStudy/README.md)。
 
-以下教学例子沿用上一轮 [LoopLab](https://github.com/ahzyang/qwen-loop-logic/tree/main/QwenLogic/LoopLab) 的逐题记录。两轮三步均值恰好相同，训练方法与各种子的结果不同。查看最新记录时，请打开 [JointStudy 逐题预测](QwenLogic/JointStudy/predictions.csv)，比较独立单遍 `one`、联合一步 `joint1` 和联合三步 `joint3`。
+以下教学例子仍用早期 [LoopLab](https://github.com/ahzyang/qwen-loop-logic/tree/main/QwenLogic/LoopLab) 的逐题记录。三个阶段的训练方法和列名不同，核验同一对照时请始终在同一张表内操作。
 
 循环模型先运行第 1–9 层，再把第 10–19 层重复运行 K 遍，最后通过第 20–28 层给四个选项打分。为了避免每轮变化过大，三步方案每次只采纳计算所得改变量的三分之一。实现见 [inner.py 的 run_budget](https://github.com/ahzyang/qwen-loop-logic/blob/main/QwenLogic/LoopLab/inner.py#L12-L23)。
 
@@ -31,12 +31,12 @@
 
 ### 取得仓库，两种方式任选一种
 
-**方式 A · 下载 ZIP**　[下载项目压缩包](https://github.com/ahzyang/qwen-loop-logic/archive/refs/heads/main.zip)，解压后进入能看到 `verify_results.py`、`requirements.txt` 和 `QwenLogic` 的文件夹。Windows 下在文件资源管理器地址栏输入 `powershell`，按回车即可在此处打开终端。
+**方式 A · 下载 ZIP**　[下载本轮分支压缩包](https://github.com/ahzyang/qwen-loop-logic/archive/refs/heads/experiment/balanced-loop-20261214.zip)，解压后进入能看到 `verify_results.py`、`requirements.txt` 和 `QwenLogic` 的文件夹。Windows 下在文件资源管理器地址栏输入 `powershell`，按回车即可在此处打开终端。
 
 **方式 B · Git 克隆**　准备参与协作的同学建议选这一种。安装 [Git](https://git-scm.com/downloads) 后，在想存放项目的目录打开终端，首次执行以下两行。
 
 ```bash
-git clone https://github.com/ahzyang/qwen-loop-logic.git
+git clone --branch experiment/balanced-loop-20261214 https://github.com/ahzyang/qwen-loop-logic.git
 cd qwen-loop-logic
 ```
 
@@ -49,7 +49,7 @@ python --version
 python verify_results.py
 ```
 
-成功时会列出 LoopLab 的六个划分和 JointStudy 的七个划分。核对以下关键行，中间省略了其他划分。
+成功时会依次列出 LoopLab、JointStudy、BalanceStudy 三组结果。以下只摘录早期实验的部分关键行，本轮最后应出现 `Verified 14907 BalanceStudy prediction rows.`。
 
 ```text
 split        n     one      d1      d2      d3      d4    pc_1    pc_4
@@ -65,7 +65,7 @@ Verified 19140 JointStudy prediction rows.
 
 `pp` 表示百分点。17,718 是六个划分、三个训练种子的预测记录总行数。同一道题在不同种子下会出现多次。
 
-### 可选 · 从选项分数复核五个阶段
+### 可选 · 从选项分数复核六个阶段
 
 以下命令适用于 Windows PowerShell。它们会在当前目录创建独立的 Python 环境，安装 NumPy，再从分数文件核对预测、停止规则和统计结果。
 
@@ -75,7 +75,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe verify_results.py --full
 ```
 
-macOS 或 Linux 可用 `python3 -m venv .venv` 创建环境，然后把后两行的解释器路径换成 `.venv/bin/python`。最后看到 `All five stages verified on CPU.` 即通过。
+macOS 或 Linux 可用 `python3 -m venv .venv` 创建环境，然后把后两行的解释器路径换成 `.venv/bin/python`。最后看到 `All six stages verified on CPU.` 即通过。
 
 ## 3. 动手查两道题，复算一次净增益
 
@@ -110,7 +110,7 @@ $spoiled = @($rows | Where-Object { $_.one -eq $_.gold -and $_.d3 -ne $_.gold })
 | 分析错题和复核提升幅度 | [逐题预测](https://github.com/ahzyang/qwen-loop-logic/blob/main/QwenLogic/LoopLab/predictions.csv) · [主统计](https://github.com/ahzyang/qwen-loop-logic/blob/main/QwenLogic/LoopLab/summary.json) · [三步追加分析](https://github.com/ahzyang/qwen-loop-logic/blob/main/QwenLogic/LoopLab/posthoc.json) |
 | 恢复原题、重新训练 | [数据来源与准备顺序](https://github.com/ahzyang/qwen-loop-logic/blob/main/REPRODUCE.md) · [LoopLab 训练流程](https://github.com/ahzyang/qwen-loop-logic/blob/main/QwenLogic/LoopLab/reproduce.md) |
 
-公开仓库提供题号、参考选项、预测、选项分数、代码和报告。**原题、模型权重和训练缓存需另行准备。** 重训会写入同名结果文件，请使用独立副本。本轮仅使用物理 GPU 2 和 7，详见 [JointStudy 重训步骤](QwenLogic/JointStudy/README.md)。日常复核无需连接服务器。
+公开仓库提供题号、参考选项、预测、选项分数、代码和报告。**原题、模型权重和训练缓存需另行准备。** 请使用独立副本。本轮仅使用物理 GPU 2 和 7，详见 [BalanceStudy 重训步骤](QwenLogic/BalanceStudy/REPRODUCE.md)。日常复核无需连接服务器。
 
 ## 5. 受邀后怎样提交自己的分析
 

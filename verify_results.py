@@ -119,12 +119,62 @@ def verify_joint():
     print("Verified", sum(map(len, results.values())), "JointStudy prediction rows.", flush=True)
 
 
+def verify_balance():
+    """Independently recount the three paired seeds and the live route from the CSV."""
+    root = PROJECT / "BalanceStudy"
+    study = json.loads((root / "summary.json").read_text("utf-8"))
+    runs = defaultdict(list)
+    for row in read_csv(root / "predictions.csv"):
+        runs[row["split"], int(row["seed"])].append(row)
+    seeds = [42, 43, 44]
+    require(study["seeds"] == seeds, "Unexpected BalanceStudy seeds")
+    require(set(runs) == {(s, i) for s in study["datasets"] for i in seeds}, "Missing split or seed")
+    for seed in seeds:
+        a, b = [json.loads((root / f"runs/k{k}-{seed}.json").read_text("utf-8")) for k in (1, 3)]
+        require(a["params"] == b["params"] == 596049920, "Model size mismatch")
+        require([e["step"] for e in a["history"]] == [e["step"] for e in b["history"]] == [267, 534, 801],
+                "Budget mismatch")
+        require([e["plan"] for e in a["history"]] == [e["plan"] for e in b["history"]],
+                "Input tokens, labels, shuffle or microbatches differ")
+    print("\nBalanceStudy\nsplit        n  single    loop   gain_pp")
+    for split, part in study["datasets"].items():
+        batches = [runs[split, i] for i in seeds]
+        idx = [(r["id"], r["gold"]) for r in batches[0]]
+        require(len(idx) == part["n"] == len({q for q, _ in idx}), "Invalid row count")
+        for items in batches:
+            require([(r["id"], r["gold"]) for r in items] == idx, f"Unpaired IDs: {split}")
+        pct = {}
+        for name, record in part["metrics"].items():
+            require(all(r[name] in {"A","B","C","D"} for items in batches for r in items),
+                    f"Bad choice: {name}")
+            hits = [sum(r[name] == r["gold"] for r in items) for items in batches]
+            pct[name] = 100 * sum(hits) / (len(idx)*3)
+            require(hits == record["counts"] and abs(pct[name]-record["pct"]) < 0.000051,
+                    f"Bad accuracy: {split}/{name}")
+        for pair, change in part["paired"].items():
+            left, right = pair.split("-")
+            if left not in pct or right not in pct:
+                continue  # Reordering uses additional NPZ files in the full checks.
+            require(abs(pct[left]-pct[right]-change["pp"]) < 0.000051, f"Bad gap: {pair}")
+            for j, items in enumerate(batches):
+                good = sum(r[left] == r["gold"] != r[right] for r in items)
+                bad = sum(r[right] == r["gold"] != r[left] for r in items)
+                require([good,bad,good-bad] == [change[k][j] for k in ("fixed","spoiled","net")],
+                        f"Wrong changes: {split}/{pair}")
+        for key, info in part["exits"].items():
+            counts = [sum(r[key+"_round"] == str(k) for items in batches for r in items) for k in (1,2,3)]
+            require(counts == info["stage_counts"], f"Bad route: {key}")
+        print(f"{split:<9} {len(idx):4d}{pct['single']:8.2f}{pct['loop']:8.2f}{pct['loop']-pct['single']:+10.4f}")
+    print("Verified", sum(map(len, runs.values())), "BalanceStudy prediction rows.", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--full", action="store_true", help="Also check all stages and NPZ scores with NumPy")
     args = parser.parse_args()
     verify_looplab()
     verify_joint()
+    verify_balance()
     if args.full:
         if not __debug__ or sys.flags.optimize:
             parser.error("Use Python without -O for the archived assertion checks")
@@ -138,12 +188,14 @@ def main():
             ("RecurStudy/check.py", ["--logits", "--sha"]),
             ("LoopLab/verify.py", ["--sha"]),
             ("JointStudy/report.py", []),
+            ("BalanceStudy/test_method.py", []),
+            ("BalanceStudy/audit.py", []),
         ):
             path = PROJECT / script
             print(f"\n[{script}]", flush=True)
             subprocess.run([sys.executable, "-B", "-X", "utf8", path.name, *flags],
                            cwd=path.parent, check=True)
-        print("All five stages verified on CPU.")
+        print("All six stages verified on CPU.")
 
 
 if __name__ == "__main__":

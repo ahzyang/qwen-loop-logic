@@ -17,7 +17,7 @@ def schedules(tr,seed):
     for offset in (0,1,2):
         yield [ORIG if guard else o[offset:]+o[:offset] for o,guard in zip(initial,keep)],keep
 
-def make_epoch(tr,tok,groups,order,sched,keep):
+def make_epoch(tr,tok,groups,order,sched,keep,cuts=None):
     prompts=[prompt(r,tok,p)[0] for r,p in zip(tr,sched)]
     seq=tok(prompts,add_special_tokens=False,padding=False,truncation=False)['input_ids']
     targets=[p.index(r['answer']) for r,p in zip(tr,sched)]
@@ -32,7 +32,7 @@ def make_epoch(tr,tok,groups,order,sched,keep):
         v=np.zeros((len(ids),n),dtype='<i8')
         for a,j in enumerate(ids):v[a,:len(seq[j])]=seq[j]
         ends=np.array([len(seq[j])-1 for j in ids],dtype='<i8')
-        size=max(1,MICRO//n)
+        size=max(1,MICRO//n) if cuts is None else cuts[len(packed)]
         h.update(np.array([i,len(ids),n,size,*ids],dtype='<i8').tobytes())
         h.update(v.tobytes());h.update(ends.tobytes())
         padded+=v.size;micro+=math.ceil(len(ids)/size)
@@ -43,9 +43,10 @@ def make_epoch(tr,tok,groups,order,sched,keep):
               padded=padded,microbatches=micro,updates=len(packed))
     return packed,info
 
-def fit(k,seed,card):
+def fit(k,seed,card,control=False):
     assert k in [1,3] and seed in [42,43,44]
-    name=f'k{k}-{seed}'
+    if control:assert k==1
+    name=f'noaug-{seed}' if control else f'k{k}-{seed}'
     path=RUN/(name+'.json')
     if path.exists() or (RUN/(name+'.pt')).exists():raise FileExistsError(name)
     init(seed)
@@ -77,6 +78,16 @@ def fit(k,seed,card):
     for ep,(sched,keep) in enumerate(schedules(tr,seed),1):
         order=list(range(len(groups)));rng.shuffle(order)
         train,info=make_epoch(tr,tok,groups,order,sched,keep)
+        if control:
+            # Rebuild and verify the original randomized batches, then only restore the
+            # option order and its labels. Reuse row groups and every microbatch cut.
+            ref=json.loads((RUN/f'k1-{seed}.json').read_text('utf-8'))['history'][ep-1]['plan']
+            assert ref==info
+            cuts=[item[-1] for item in train]
+            del train
+            train,info=make_epoch(tr,tok,groups,order,[ORIG]*len(tr),keep,cuts)
+            assert info['changed']==0 and info['microbatches']==ref['microbatches']
+            info['paired_augmented_sha256']=ref['sha256']
         print('PLAN',name,ep,info,flush=True)
         net.train()
         seen=0; num=torch.zeros((),device='cuda')
@@ -116,6 +127,6 @@ def fit(k,seed,card):
 
 if __name__=='__main__':
     for task in sys.argv[2:]:
-        k,seed=map(int,task.split('-'))
-        fit(k,seed,int(sys.argv[1]))
+        method,seed=task.split('-')
+        fit(1 if method=='noaug' else int(method),int(seed),int(sys.argv[1]),control=method=='noaug')
         torch.cuda.empty_cache()
