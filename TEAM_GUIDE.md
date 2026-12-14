@@ -1,5 +1,7 @@
 # 中文行测循环推理项目｜组员上手指南
 
+> 如果你负责剧本角色知情核验，请先读 [NarrativeLoop 组员接手说明](NarrativeLoop/README.md)。以下步骤针对行测实验。
+
 **项目仓库**　[ahzyang/qwen-loop-logic](https://github.com/ahzyang/qwen-loop-logic)　·　**模型**　Qwen3-0.6B　·　**实验快照**　2026 年 12 月 14 日
 
 **让千问重复计算中间十层，能多答对几道题？** 我们用同一批中文选择题做对照，模型直接读题干、问句和四个选项。
