@@ -1,0 +1,258 @@
+{
+  "ExploreToM_sample": {
+    "items": 13309,
+    "order": {
+      "-1": 847,
+      "1": 3278,
+      "2": 9184
+    },
+    "stories": 621,
+    "structures": 619
+  },
+  "FANToM": {
+    "belief_questions_by_type": {
+      "first-order": 870,
+      "second-order:accessible": 286,
+      "second-order:acyclic": 191,
+      "second-order:cyclic": 193
+    },
+    "contrast": {
+      "all_pairs": 244,
+      "conv_ids": 128,
+      "groups": 145,
+      "involved_rows": 387,
+      "short_contexts": 145
+    },
+    "conv_ids": 253,
+    "rules": {
+      "everyone_knows": {
+        "accuracy": 0.7873258128732581,
+        "all_in_set": 229,
+        "exact_set": 0.2632183908045977,
+        "macro_f1": 0.4405049192500464,
+        "no_yes": 641,
+        "yes_yes": 2373
+      },
+      "fewest_lines": {
+        "accuracy": 0.8772395487723955,
+        "all_in_set": 552,
+        "exact_set": 0.6344827586206897,
+        "macro_f1": 0.8321612100021192,
+        "no_no": 541,
+        "no_yes": 100,
+        "yes_no": 270,
+        "yes_yes": 2103
+      },
+      "first": {
+        "accuracy": 0.6098208360982084,
+        "all_in_set": 168,
+        "exact_set": 0.19310344827586207,
+        "macro_f1": 0.48044994415274883,
+        "no_no": 167,
+        "no_yes": 474,
+        "yes_no": 702,
+        "yes_yes": 1671
+      },
+      "longest_internal_silence": {
+        "accuracy": 0.6111479761114798,
+        "all_in_set": 169,
+        "exact_set": 0.19425287356321838,
+        "macro_f1": 0.48130109666009413,
+        "no_no": 167,
+        "no_yes": 474,
+        "yes_no": 698,
+        "yes_yes": 1675
+      }
+    },
+    "sets": 870,
+    "short_binary_rows": 3014,
+    "short_contexts": 369,
+    "speaker_diagnostics": {
+      "sets_with_extra_speaker_tags": 70,
+      "ties_for_fewest": 92
+    }
+  },
+  "Jev_ToM_external_OpenJev_0.6B": {
+    "bigtom": "74.58333333333333",
+    "cogtom": "42.5255338904364",
+    "fantom-short": "29.141274238227147",
+    "hitom": "31.818181818181817",
+    "model": "OpenJev-0.6B",
+    "model_id": "IamBusy/OpenJev-0.6B",
+    "model_type": "typed_decision",
+    "opentom-discrete": "39.123568890643504",
+    "overall_accuracy_pct": "43.18909575627552",
+    "simpletom": "56.9023569023569",
+    "tomato": "19.98567335243553",
+    "tombench-en": "40.68493150684932",
+    "tomi": "53.93700787401575"
+  },
+  "MuSR_object": {
+    "items": 256,
+    "stories": 64
+  },
+  "OmniToM": {
+    "beliefs": 22343,
+    "knowledge_access": {
+      "Private": 11046,
+      "Public": 10055,
+      "Shared": 1242
+    },
+    "mental_source": {
+      "Imagination": 14,
+      "Inference": 6555,
+      "Memory": 1750,
+      "Narration": 7277,
+      "Perception": 4510,
+      "Testimony": 1859,
+      "Unknown": 378
+    },
+    "order": {
+      "0": 7276,
+      "1": 12763,
+      "2": 2200,
+      "3": 104
+    },
+    "stories": 895,
+    "truth_status": {
+      "False": 788,
+      "True": 17697,
+      "Unknown": 3858
+    }
+  },
+  "OpenToM": {
+    "base_meta_ids": 596,
+    "location_cg_fo": 1192,
+    "location_cg_so": 1192
+  },
+  "STAGE_v0": {
+    "access": {
+      "by_type": {
+        "inferred": 357,
+        "involved": 7987,
+        "told": 1978,
+        "witnessed": 9036
+      },
+      "different_access_mode": 1301,
+      "different_acquisition_scene": 0,
+      "different_first_access": 0,
+      "distinct_facts": 16469,
+      "films_with_asynchronous_facts": 0,
+      "knowledge_access_links": 19358,
+      "memories": 18387,
+      "multi_time_role_facts": 0,
+      "nonempty_distinct_access_ids": 14385,
+      "roles": 199,
+      "shared_by_2": 2762,
+      "unanchored_links": 0
+    },
+    "archived_script_hash_matches": 1,
+    "boundary_risk_type": {
+      "future_information": 123,
+      "none": 967,
+      "stance_timing": 1,
+      "unknown_information": 46
+    },
+    "checkpoints": 690,
+    "films": 42,
+    "future_forbidden_ids_nonempty": 631,
+    "mode_audit": {
+      "ambiguous_role_facts": 0,
+      "film_role_keys": 199,
+      "mode_combinations_shared": {
+        "inferred": 12,
+        "inferred+involved": 55,
+        "inferred+involved+witnessed": 1,
+        "inferred+told": 6,
+        "inferred+told+witnessed": 1,
+        "inferred+witnessed": 47,
+        "involved": 182,
+        "involved+told": 356,
+        "involved+told+witnessed": 7,
+        "involved+witnessed": 671,
+        "told": 84,
+        "told+witnessed": 157,
+        "witnessed": 1183
+      },
+      "role_facts": 19358
+    },
+    "nested_refs": 1090,
+    "prompt_family": {
+      "goal_decision_pressure": 177,
+      "knowledge_boundary_probe": 147,
+      "memory_grounded_reflection": 216,
+      "persona_invariant": 4,
+      "relationship_stance": 593
+    },
+    "single_turn": 1137,
+    "state_claim_occurrences": 4704,
+    "trajectories": 104,
+    "witnessed_and_told_fact_keys": 165,
+    "witnessed_and_told_films": 34
+  },
+  "STAGE_zhuiwen_snapshot": {
+    "films": 42,
+    "films_with_dialogue_beliefs": 41,
+    "qa": 1548,
+    "sum_metadata_scene_counts": 4617,
+    "types": {
+      "causal/relational queries": 230,
+      "character states": 876,
+      "detailed description": 113,
+      "dialogue/beliefs": 200,
+      "objects/props": 40,
+      "scene localization": 26,
+      "temporal references": 44,
+      "terminology/abbreviation/concept": 19
+    },
+    "with_evidence": 1548
+  },
+  "ToMBench_attention": {
+    "exact_en_story_matches_omni": 0,
+    "items": 20,
+    "questions_per_story": {
+      "1": 20
+    },
+    "stories_en": 20,
+    "stories_zh": 20
+  },
+  "ToMBench_false_belief": {
+    "exact_en_story_matches_omni": 97,
+    "items": 600,
+    "questions_per_story": {
+      "6": 100
+    },
+    "stories_en": 100,
+    "stories_zh": 100
+  },
+  "ToMBench_percepts": {
+    "exact_en_story_matches_omni": 2,
+    "items": 40,
+    "questions_per_story": {
+      "1": 4,
+      "2": 18
+    },
+    "stories_en": 22,
+    "stories_zh": 22
+  },
+  "ToMi_test": {
+    "questions": 5994,
+    "stories": 999
+  },
+  "ToMi_train": {
+    "questions": 5994,
+    "stories": 999
+  },
+  "ToMi_val": {
+    "questions": 5994,
+    "stories": 999
+  },
+  "percept_fantom": {
+    "part_id": 311,
+    "rows": 7129
+  },
+  "percept_tomi": {
+    "rows": 600,
+    "story": 529
+  }
+}

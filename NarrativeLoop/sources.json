@@ -1,0 +1,1097 @@
+{
+  "fantom.tar.gz": {
+    "url": "https://storage.googleapis.com/ai2-mosaic-public/projects/fantom/fantom.tar.gz",
+    "sha256": "1d08dfa0ea474c7f83b9bc7e3a7b466eab25194043489dd618b4c5223e1253a4",
+    "size": 1040898
+  },
+  "omni.jsonl": {
+    "url": "https://huggingface.co/datasets/BridgeAI-Lab/omnitom-benchmark/resolve/3fd579a4cc50bd90a57b2a9e3ac3fd690b58ee97/benchmark_story_belief_labels.jsonl",
+    "sha256": "facbfc47fd8f8b419ea609e78b758c9d7f680e61ddb48a862fb1d95b97ad0297",
+    "size": 6691050
+  },
+  "explore.csv": {
+    "url": "https://huggingface.co/datasets/facebook/ExploreToM/resolve/a4ac6f257e0034945f829716047ae6306dc625a0/ExploreToM-data-sample.csv",
+    "sha256": "f8462b1a2199819a2baef5ab321b7b9240249fe229b94c86d8d06c2c47fc448b",
+    "size": 31848634
+  },
+  "false_belief.jsonl": {
+    "url": "https://raw.githubusercontent.com/zhchen18/ToMBench/4f491f0784ed31ef93a8837615fbc48f885cf78d/data/False%20Belief%20Task.jsonl",
+    "sha256": "1a5c38362c4c883b219381e24d7b51c1f60abd959f39b6dc3e977ca11d7abff8",
+    "size": 574548,
+    "github_blob": "https://api.github.com/repos/zhchen18/ToMBench/git/blobs/6c0a9a4cdcec957fcddde1636deb1f56878009e0"
+  },
+  "attention.jsonl": {
+    "url": "https://raw.githubusercontent.com/zhchen18/ToMBench/4f491f0784ed31ef93a8837615fbc48f885cf78d/data/Knowledge-Attention%20Links.jsonl",
+    "sha256": "9ea4c7bfc2086d4ebaa2a31cc1993ea2774f72e642d7415dbb9c9c0e21ead94f",
+    "size": 44564,
+    "github_blob": "https://api.github.com/repos/zhchen18/ToMBench/git/blobs/b0945bca6fe2c73056a9fffc172161b471580c33"
+  },
+  "percepts.jsonl": {
+    "url": "https://raw.githubusercontent.com/zhchen18/ToMBench/4f491f0784ed31ef93a8837615fbc48f885cf78d/data/Percepts-Knowledge%20Links.jsonl",
+    "sha256": "dda5b279b926eef0e0c440cef4ef68cbebbf82fc6c7b109b213c15c2f9d94804",
+    "size": 35406,
+    "github_blob": "https://api.github.com/repos/zhchen18/ToMBench/git/blobs/078ba7c01b668dc602822b3a04c9c056172d9bc8"
+  },
+  "tomi.zip": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/ToMi/dea2bca9b366c41cdab0bd717353cc02453e193e/tomi_balanced_story_types.zip",
+    "sha256": "d8389ecf09749b4a49c56752a8ce44afac8c3d363391b5c29c8fa7032613ece6",
+    "size": 403507,
+    "github_blob": "https://api.github.com/repos/facebookresearch/ToMi/git/blobs/02f4a708dddeb62140ede0b112069d001765472f"
+  },
+  "percept_fantom.csv": {
+    "url": "https://raw.githubusercontent.com/chanijung/PercepToM/39e502a317322007d67659b0ca03573aedb0b013/dataset/Percept_FANToM/Percept-FANToM.csv",
+    "sha256": "69ceaa7c1abc894ad8ef7a811d772f399393bf725e8dab7a4197465f74337691",
+    "size": 2506162,
+    "github_blob": "https://api.github.com/repos/chanijung/PercepToM/git/blobs/316fd34401c8beb8da1e70304a58e4e86a7bbed3"
+  },
+  "percept_tomi.csv": {
+    "url": "https://raw.githubusercontent.com/chanijung/PercepToM/39e502a317322007d67659b0ca03573aedb0b013/dataset/Percept-ToMi.csv",
+    "sha256": "9109505e318448b675e646555b6b183ad4ab8715d2e9ee37abe662c306ca896d",
+    "size": 802151,
+    "github_blob": "https://api.github.com/repos/chanijung/PercepToM/git/blobs/edef5674c456030d63a7ca0fbbcb0b7b417e87ca"
+  },
+  "benchmark_performance.csv": {
+    "url": "https://raw.githubusercontent.com/HKUST-KnowComp/Jev-ToM/158d65b200ad2ef023c18d24cdeed80157ee6791/results/benchmark_performance.csv",
+    "sha256": "60fea451a9e5dbd4fc68d3c065dbe1c56852b2219d2d14d716ee6e6240cb917e",
+    "size": 2866,
+    "github_blob": "https://api.github.com/repos/HKUST-KnowComp/Jev-ToM/git/blobs/ca90ded2287ca4babbe6337efad30b97d481dbfe"
+  },
+  "musr_object.json": {
+    "url": "https://raw.githubusercontent.com/Zayne-sprague/MuSR/b1f4d4168a9cfc6760e8b74d728e4516023dfaa5/datasets/object_placements.json",
+    "sha256": "db3789d265b9869811d967770873c1397634be53093d8a46ba1a92be1a3292f1",
+    "size": 5079054,
+    "github_blob": "https://api.github.com/repos/Zayne-sprague/MuSR/git/blobs/bc083672c66a0fca5fa7de6b43a062e9a38ec3f5"
+  },
+  "meta_data.json": {
+    "url": "https://raw.githubusercontent.com/Auureum/FactualPersona/b9449e7f82dfbff2fab2953bd16c812f9eceb83b/data/opentom_data/meta_data.json",
+    "sha256": "db3a568059c665fcf924f67af00d77bcce8a6a587b034fa0476b954a66e259c8",
+    "size": 1361968,
+    "github_blob": "https://api.github.com/repos/Auureum/FactualPersona/git/blobs/e99e72ce23f1164468e993d1662d018bc4c411e6"
+  },
+  "location_cg_fo.json": {
+    "url": "https://raw.githubusercontent.com/Auureum/FactualPersona/b9449e7f82dfbff2fab2953bd16c812f9eceb83b/data/opentom_data/location_cg_fo.json",
+    "sha256": "4486b3a7dcc029c3e2c05a242d9e6f2e8175a08590253c4ebecc228fe4b394da",
+    "size": 253450,
+    "github_blob": "https://api.github.com/repos/Auureum/FactualPersona/git/blobs/32c2982ac30a2a7964eb91bb1b2ec75269fb50df"
+  },
+  "location_cg_so.json": {
+    "url": "https://raw.githubusercontent.com/Auureum/FactualPersona/b9449e7f82dfbff2fab2953bd16c812f9eceb83b/data/opentom_data/location_cg_so.json",
+    "sha256": "ef3a711096b660a3a23bf9103d1a2b9babf9b57ed516f233d46f65fd8079f2b3",
+    "size": 280955,
+    "github_blob": "https://api.github.com/repos/Auureum/FactualPersona/git/blobs/88c3939aecf25536756ca69b04417f79ca3febb7"
+  },
+  "stage.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/chinese_movie_info.csv",
+    "sha256": "b89b2f9ede7c4aa3c80372e2ecae3b48382e816e865bc55f06ed3908df830001",
+    "size": 3749,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/477edb2e837a2e11f1a9dfeff74820a888e0982b"
+  },
+  "stage_ch031fd9f8e8339ed61190f6e72d73dc8b05e8aef2.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch031fd9f8e8339ed61190f6e72d73dc8b05e8aef2/question_pairs.csv",
+    "sha256": "ca0030a22a765b211d96dce91d99819766e088894086aedfb6d1e7713e6769cb",
+    "size": 9534,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/e2e732ec2f116b64d138a146dbdf4cd45971c94e"
+  },
+  "stage_ch0322a858c8bac81427599b9ce19beab3dfdaec4a.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch0322a858c8bac81427599b9ce19beab3dfdaec4a/question_pairs.csv",
+    "sha256": "1c23698c5f2253215004ffbc073415fd8d15c4e711fa43770af5a59426e88340",
+    "size": 8960,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/c6011942db6e09f89c9f09c0fcec77ed85de5b67"
+  },
+  "stage_ch060a57fa2cc7b375d4db567c3ec463f4c7f0dd75.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch060a57fa2cc7b375d4db567c3ec463f4c7f0dd75/question_pairs.csv",
+    "sha256": "27dc60287b9f208273889027d1821cac468ebf8072008a6b0ce8f6c9e6777889",
+    "size": 9608,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/e850c1651e7d14f87304e8a3ccd85392f08178d1"
+  },
+  "stage_ch0a030ed73550489a6cf95bdd8d09a426c8f45a6a.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch0a030ed73550489a6cf95bdd8d09a426c8f45a6a/question_pairs.csv",
+    "sha256": "4b91db27ea270959cdc9a4c739d25c04b3ab92131d4ec3fe7b0deb62cb4a9c1a",
+    "size": 10338,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/066a691a4fb089d1c2c8f203b83eba9f2e4c26e2"
+  },
+  "stage_ch0b3b18b813e9ce3dcea7e660ab062e79e2637aab.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch0b3b18b813e9ce3dcea7e660ab062e79e2637aab/question_pairs.csv",
+    "sha256": "9a5cf6d643a3e85f3c598fd401c16863cbfc5673689b81d5186fc3d9909b4868",
+    "size": 10877,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/ae20348a95d1f0bbc4fedee9ac01500240507a72"
+  },
+  "stage_ch0c733d3c1e5b335c7a44a0c18d42e0b8ec40a841.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch0c733d3c1e5b335c7a44a0c18d42e0b8ec40a841/question_pairs.csv",
+    "sha256": "b943fbe28565f0c5efd046c3820b7baa219b47805d8e37b914b730ed50d46ae4",
+    "size": 11334,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/9801eea722f5ad3e13a9ddd38f0fba98f7970167"
+  },
+  "stage_ch232d9fa92b0f7586b39d9a6beb75dc2827489ed3.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch232d9fa92b0f7586b39d9a6beb75dc2827489ed3/question_pairs.csv",
+    "sha256": "124050da948f0d094b57ce0e5355aee1790d42713de9a8f92b92b5e9cb176b38",
+    "size": 11057,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/95caed9dedf544894621aff30d9747dee2915efd"
+  },
+  "stage_ch264d4181722e2f969e974d0f57ae7dea83d4bef4.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch264d4181722e2f969e974d0f57ae7dea83d4bef4/question_pairs.csv",
+    "sha256": "c1e9ca48b782d0d20f8ad82ae2cbfa6a7bdfe530b04717d2a45f8a434a71d782",
+    "size": 10585,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/3abc5fae9c764cd3dd171ca0b443b92042f2f49c"
+  },
+  "stage_ch28bd3f170039ebe85275b2d5a4d26c1bb8c8f2f0.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch28bd3f170039ebe85275b2d5a4d26c1bb8c8f2f0/question_pairs.csv",
+    "sha256": "595c483296f0e0750862ed5d2fdbb20a5aa7ca1adf5effb6fa1b8ba6f3840ea4",
+    "size": 12307,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/8f39565d5586f43f898d11c1886178bd40d0aa28"
+  },
+  "stage_ch2900df1120653869ea00145a6edac6585a0c942f.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch2900df1120653869ea00145a6edac6585a0c942f/question_pairs.csv",
+    "sha256": "b3e2eef54e043c2325509e0df41ce5cefb2b050c6e7cc96b52e88a4f89a8bcff",
+    "size": 13696,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/3294bb210d5a07cf4924ee7e1c9826951b7f55de"
+  },
+  "stage_ch3a57b2f5c710ef650faa2af0210b76d702c456a7.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch3a57b2f5c710ef650faa2af0210b76d702c456a7/question_pairs.csv",
+    "sha256": "a612e74830cd95fd7a1cfaa684a49161c3b1862080357d026b1d972f47b8297e",
+    "size": 10723,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/c9855cadec6b44b53ed49de6af6b305079c06f58"
+  },
+  "stage_ch3e4c8f9bd713a665352a147555ff68bf302935cf.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch3e4c8f9bd713a665352a147555ff68bf302935cf/question_pairs.csv",
+    "sha256": "27cbd670ef3670d2203ddd0fcb31a088aaefe5a32182fd6b0a869eaacefd8f3d",
+    "size": 8175,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/caff3f4e5b7de1c318f285158a21c97b0773d81f"
+  },
+  "stage_ch48a3d3de9f887c24c526ff5db17160702612afcb.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch48a3d3de9f887c24c526ff5db17160702612afcb/question_pairs.csv",
+    "sha256": "cba7bbe00e71b628282e636305d48584eaada76385fc85840d9dcc26788c827e",
+    "size": 10105,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/e742cb03ea29874086eb8e7d3667beebd497713d"
+  },
+  "stage_ch4d39a27d2dbb2057f23eff0c5ccbfc3501a343a3.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch4d39a27d2dbb2057f23eff0c5ccbfc3501a343a3/question_pairs.csv",
+    "sha256": "ec41d3a2f4b4367745ebd4b206bbec3989d2879590ca51042062c714f1c25d05",
+    "size": 9771,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/3202d642ed9fd82154bc2a4ad6436da63582db9e"
+  },
+  "stage_ch554cfa228c483a7e64cb73bbc932dcb8415e69c3.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch554cfa228c483a7e64cb73bbc932dcb8415e69c3/question_pairs.csv",
+    "sha256": "a33c924e32bb7142b16ac6d47e187080a8428a13f1289013503f1e2c846b8a15",
+    "size": 9932,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/d667aeb1d712a2f408bc66191a1814142020ccd3"
+  },
+  "stage_ch65a92838a9e782e6aae93c01ec0de618faca113f.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch65a92838a9e782e6aae93c01ec0de618faca113f/question_pairs.csv",
+    "sha256": "21da312587e73c49e79ac86e26c582cc3edb527b63813e9a9e0c214fdffc55eb",
+    "size": 10560,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/7dcdeebf6e56de31336347615e14fbbb776ea707"
+  },
+  "stage_ch6c733e4efe1ce5abf66b263d3cb3b9d6b0e66881.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch6c733e4efe1ce5abf66b263d3cb3b9d6b0e66881/question_pairs.csv",
+    "sha256": "dda923ca52c949e244dcbabf9d1dd8e9b3fdfa54c771a8c64ee030d4b75c3383",
+    "size": 10019,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/5ce08528fba9a5428d18778b25d48876a2b069dd"
+  },
+  "stage_ch6d1d9f66a85adc2119804cfbe50dea12dba17fc3.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch6d1d9f66a85adc2119804cfbe50dea12dba17fc3/question_pairs.csv",
+    "sha256": "f8bab659d25cc21d872118fd31c47062dcdc3e7ad0872a9f7a239ed29307e5d7",
+    "size": 11873,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/69adebd73f928d9286806a6100c449d95a174f53"
+  },
+  "stage_ch73ecaf82fb8df861b68086928a68837ffe7b8836.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch73ecaf82fb8df861b68086928a68837ffe7b8836/question_pairs.csv",
+    "sha256": "8ed439843377d9a74fd39399e837a2ab39cda724b147bc7e065cd67c89fdd737",
+    "size": 11869,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/c1042ca853cf93065671ead7e3546d17cb0773d2"
+  },
+  "stage_ch7f2f1c3b1d9899f8dea12e1b14d136c1c64f0e8f.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch7f2f1c3b1d9899f8dea12e1b14d136c1c64f0e8f/question_pairs.csv",
+    "sha256": "df63d9cb48f407cd3af927e58b4f0e5a1b8a66529cecf79aa75e06063ed72895",
+    "size": 10316,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/8ab3437b8c2226205688be266bc1a77ae8afe810"
+  },
+  "stage_ch8606bf8817d260b5a5068017192d58bcb3968160.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch8606bf8817d260b5a5068017192d58bcb3968160/question_pairs.csv",
+    "sha256": "f9d9bdeecf0a26389a165e2b9ab8e52c5377e96d50ad4a34d8a88558940c233e",
+    "size": 11151,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/702058b65fd4326e8096f9ee4af01dee0262786d"
+  },
+  "stage_ch89a645353ab1034f9c3cf6f0e52cb1d825a383d8.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch89a645353ab1034f9c3cf6f0e52cb1d825a383d8/question_pairs.csv",
+    "sha256": "53be0bdf129db330b136126bc4692e0589852d5a33480c012e3c66031648764a",
+    "size": 13874,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/3972814b9967cbfe483ca45f291fe1d6af976aab"
+  },
+  "stage_ch8a8ced6eb92fd22eb399f04e3dc5091bc76fb001.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch8a8ced6eb92fd22eb399f04e3dc5091bc76fb001/question_pairs.csv",
+    "sha256": "d6df6baba8dbead7d953f99db8f0f9ce17f53d03e3f9651959c9b82f84144313",
+    "size": 10479,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/ba0a03fb33b47035972c816512eeef422144d03d"
+  },
+  "stage_ch9c01ad091190fa199992e11c4db3753ed009c3b3.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/ch9c01ad091190fa199992e11c4db3753ed009c3b3/question_pairs.csv",
+    "sha256": "d8e3511027d7b08e88b4225fb0c27f7833548c3d231ca206c6e8188a5ce12d4c",
+    "size": 11230,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/8940f8b46052842d201b377ce3f39a412fb28372"
+  },
+  "stage_cha6a614a1901d587ca47bfaad01e2091c55ef0410.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/cha6a614a1901d587ca47bfaad01e2091c55ef0410/question_pairs.csv",
+    "sha256": "6c0b675be9c58c00a649b9ef9c1b9de00c3e1b53ee2da8f38892f0fc78f66eec",
+    "size": 11453,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/a98e2bbd6281b8af28c5a1073395e0e0083ac3c1"
+  },
+  "stage_cha9b2e0b377b122037bc5bcbe4ed13155ee1ea4dd.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/cha9b2e0b377b122037bc5bcbe4ed13155ee1ea4dd/question_pairs.csv",
+    "sha256": "958415e29eee9e07db4a958a93b692042f5843d012ff18728e2da14ddbbdefaa",
+    "size": 10479,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/07f25761f73b64786438073fddede6caf1cc55e3"
+  },
+  "stage_chad83aa5c1d76c9068cb7f2693704827931d91b36.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chad83aa5c1d76c9068cb7f2693704827931d91b36/question_pairs.csv",
+    "sha256": "b25db0b0b4ad48babfedb5e8f5378045c964eaeb232bffc8f5c252f0948b19ec",
+    "size": 11027,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/e6b0fadf8e0dec02b7ca654fdd643e303cbe9636"
+  },
+  "stage_chae00e2dc4c421582cf30f3c1560de30f5db40b72.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chae00e2dc4c421582cf30f3c1560de30f5db40b72/question_pairs.csv",
+    "sha256": "0a4985a14b1e4bc3f16ea89b62186eae3b1f8dea3fb2a0873c83aa57bcbd5357",
+    "size": 11500,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/bbfe75cb9446aa73a56a8a7974b9f402b81555ea"
+  },
+  "stage_chb23b5d80b64a100b58872d47658af25d2191f4cd.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chb23b5d80b64a100b58872d47658af25d2191f4cd/question_pairs.csv",
+    "sha256": "25f6f678e6b90211f812e59dd634e7076404ea3b97adf83163d7a6be6117d9c7",
+    "size": 14135,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/8988a89eae189d30c97a4b24acb147a9f23a3d89"
+  },
+  "stage_chb8e00f0278050f26b72df848231e592f51534361.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chb8e00f0278050f26b72df848231e592f51534361/question_pairs.csv",
+    "sha256": "05c0f12b1a77188fb4c743499c398e69bfc57ed32659e8d27313121de2c6855d",
+    "size": 10615,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/968104ff0057b84d1f8d20fe54359673a510228f"
+  },
+  "stage_chc287cf500dba3fdc512a55d138da55aa1b4d72c5.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chc287cf500dba3fdc512a55d138da55aa1b4d72c5/question_pairs.csv",
+    "sha256": "eae8b7004f2773996e18d1769102b924e5fc2547a6bff14542bd08b16b6c90f8",
+    "size": 10319,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/c1f1fda5c8810e4f84c76615673529739f330506"
+  },
+  "stage_chc2f31bb0076a9af2ee30ece37559865c58b9b2ad.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chc2f31bb0076a9af2ee30ece37559865c58b9b2ad/question_pairs.csv",
+    "sha256": "7cbe9db4c7fd7c3a07f917b10f676c332c3d6bb2bbc9739107a87f6d7ebfdf10",
+    "size": 13769,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/db69832f08fe8eae1b83bb34759de792886aabde"
+  },
+  "stage_chc685e0cf677e155ba6bb8fdee80921a141fe8db3.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chc685e0cf677e155ba6bb8fdee80921a141fe8db3/question_pairs.csv",
+    "sha256": "f46bd6f9a49b8e6a999421a0987bc7fa0e4e652c0582e12917f8918056d612c7",
+    "size": 10498,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/ccea333fd5b71e35462f38df212906a418099d62"
+  },
+  "stage_chc8ef1e21bbf697c997957ec09a27524aaf059edf.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chc8ef1e21bbf697c997957ec09a27524aaf059edf/question_pairs.csv",
+    "sha256": "1a00fd700d68e8c94c141f29d19ba57563713ad6d0112092eb4416d3b121952e",
+    "size": 11000,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/d9428fdfb7bb704cc6d10945ce9cf199b8f89d52"
+  },
+  "stage_chc95f46bf2d0ae423702d26a7fcbe510f620879ce.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chc95f46bf2d0ae423702d26a7fcbe510f620879ce/question_pairs.csv",
+    "sha256": "ad664c388204513a923f2f42ce249ee29fa00063192dfc180bd417408256515f",
+    "size": 18563,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/764cfcff8b2210a4f1dd9e0e56b0b127c8515e02"
+  },
+  "stage_chd402648d2a03c186ae42765c5c33fee162b110b5.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chd402648d2a03c186ae42765c5c33fee162b110b5/question_pairs.csv",
+    "sha256": "c196384755c1b785e780ada5f6455a098ff52663cd0b8f9217ccedcba7911db9",
+    "size": 10130,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/1801077a8a8d0d7d47f21db552081c9b2ea1d161"
+  },
+  "stage_chdd7e4ae2272bbacd475645b1e574deb4eb829567.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chdd7e4ae2272bbacd475645b1e574deb4eb829567/question_pairs.csv",
+    "sha256": "e072df519ea9c4e0d0f5051be828dca4c9254cd3f4eb422c90f65a51d1a930a4",
+    "size": 11718,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/36fb72b7042150d49f89d25c0807a73a1d36ede4"
+  },
+  "stage_che261d398714901ce9e34d79269f6c07c1b54c65f.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/che261d398714901ce9e34d79269f6c07c1b54c65f/question_pairs.csv",
+    "sha256": "85a414695438ce77f597825cc6c21f4566e8e7092a11e6db85e6d43c13dd8cfb",
+    "size": 11772,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/0de220270c775ff579c69f4e1b93ca8196006426"
+  },
+  "stage_che5a4fc62d8f770710a95c6990e35c81c42866aa6.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/che5a4fc62d8f770710a95c6990e35c81c42866aa6/question_pairs.csv",
+    "sha256": "4e6d328575b0e2c332c4fdc687e6a4147fd92559196c15226ee67f31c7cffa2e",
+    "size": 9820,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/fd13c16859ddbab96eafb7ec29fd1da2727f71aa"
+  },
+  "stage_chec4732423c118aa09eb74002dbdbd703a266b0cc.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chec4732423c118aa09eb74002dbdbd703a266b0cc/question_pairs.csv",
+    "sha256": "6e866ebccd34fda203f600dc83a2f07eea6bccfce25a4e73b511a6ee8b7eb0d2",
+    "size": 10559,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/bcf1c498dc0fcfd94061e24f35c6a520ca79ef53"
+  },
+  "stage_chf32a77e1d4c1d385b707ddbcb565ff3d2d4cce3c.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chf32a77e1d4c1d385b707ddbcb565ff3d2d4cce3c/question_pairs.csv",
+    "sha256": "ea345d60ec8c71a6849f4bde20a3799a1508de68ccd73de9d4263a8554a40c5c",
+    "size": 10839,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/9ffa991566709be5aba47d51b5b8e8e41b74e38b"
+  },
+  "stage_chf4bc38ad92a58a87e8b51efe2214e53d0e6b2e96.csv": {
+    "url": "https://raw.githubusercontent.com/zhuiwen-ai/STAGE/0234d2ed2a57cf4a7ff5db0f45d77ad68e0dad41/Chinese/chf4bc38ad92a58a87e8b51efe2214e53d0e6b2e96/question_pairs.csv",
+    "sha256": "39c8edfec063588529c61f572e49881a10abbbb6df2d1876bfb8e1aaa577781f",
+    "size": 11220,
+    "github_blob": "https://api.github.com/repos/zhuiwen-ai/STAGE/git/blobs/9a785901a046073844e7f4a2540bf3d595c45d54"
+  },
+  "ch031fd9f8e8339ed61190f6e72d73dc8b05e8aef2_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch031fd9f8e8339ed61190f6e72d73dc8b05e8aef2/task_1_reference_state_update.json",
+    "sha256": "a53dd3916f4b15744f92c5b3dc53d84caa6d465f0addc0dd26bb6959d7c8fc71",
+    "size": 27250,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/d46a8787aae8ca592d2529a48078d4cae449edbe"
+  },
+  "ch031fd9f8e8339ed61190f6e72d73dc8b05e8aef2_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch031fd9f8e8339ed61190f6e72d73dc8b05e8aef2/task_3_role_assets.json",
+    "sha256": "f7fbca7b74f06acf5ae0381899b8b727ce126a27fff3e02a7b46dde067a2dbde",
+    "size": 1144086,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/56266c7939e20199bb2dc814786d1a523f2ddd7f"
+  },
+  "ch031fd9f8e8339ed61190f6e72d73dc8b05e8aef2_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch031fd9f8e8339ed61190f6e72d73dc8b05e8aef2/task_3_single_turn.json",
+    "sha256": "eeef06ab41fe79a1b065c314ea4f2b21acc575b6b9b78133baf2c562744ccade",
+    "size": 31743,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/ba2b5fd0e9b05e4b7de3cf127b62e0df7a7c686c"
+  },
+  "ch0322a858c8bac81427599b9ce19beab3dfdaec4a_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0322a858c8bac81427599b9ce19beab3dfdaec4a/task_1_reference_state_update.json",
+    "sha256": "de84d9004dbfb981521ea7817bef071345f9db05598641a16c9e0e643237af33",
+    "size": 12219,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/ddaaaefe5eabf05e13cf0dd9b6456f3fd1da01e0"
+  },
+  "ch0322a858c8bac81427599b9ce19beab3dfdaec4a_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0322a858c8bac81427599b9ce19beab3dfdaec4a/task_3_role_assets.json",
+    "sha256": "3c198dcb355451b87ce2578d83d333c522f2cfd10c5b32320eb4f95c456d8924",
+    "size": 254427,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/c9009dbfaafbbc67b3de33b60edfd1ef9c95478c"
+  },
+  "ch0322a858c8bac81427599b9ce19beab3dfdaec4a_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0322a858c8bac81427599b9ce19beab3dfdaec4a/task_3_single_turn.json",
+    "sha256": "b19d576d1a1eafe31e99c4b10b98318a07422208579f8acb47bc7e77a5cb69fc",
+    "size": 22754,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/9f13da2d0343fe37cea2c9f8bc382431e4fa3678"
+  },
+  "ch060a57fa2cc7b375d4db567c3ec463f4c7f0dd75_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch060a57fa2cc7b375d4db567c3ec463f4c7f0dd75/task_1_reference_state_update.json",
+    "sha256": "4fe244bdc3852625a75f04f8c3d45f573ef49c5f5071ee6afc96be147ee3be5a",
+    "size": 64971,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/6333426f947a7fedabd99d01c4d26ee6bf731b9f"
+  },
+  "ch060a57fa2cc7b375d4db567c3ec463f4c7f0dd75_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch060a57fa2cc7b375d4db567c3ec463f4c7f0dd75/task_3_role_assets.json",
+    "sha256": "ae119d4c7f4408a4c9a8d51faf7418af1c48fe634f58f4c434483787247115b7",
+    "size": 1072519,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/6464cf38fed564e907e713a6458b3a8fe231d977"
+  },
+  "ch060a57fa2cc7b375d4db567c3ec463f4c7f0dd75_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch060a57fa2cc7b375d4db567c3ec463f4c7f0dd75/task_3_single_turn.json",
+    "sha256": "39410547b6a81d43fe1834b78372c7c7e0b919997e5307920b72040c718af9f4",
+    "size": 48391,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/371df717d544f78118f28fe8eefe1026bb78bdca"
+  },
+  "ch0a030ed73550489a6cf95bdd8d09a426c8f45a6a_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0a030ed73550489a6cf95bdd8d09a426c8f45a6a/task_1_reference_state_update.json",
+    "sha256": "fba9c39aac0b850248dea5dfbc5fa1c2f49ab6773b49f98606a5c188cb06bed2",
+    "size": 137030,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/91ab5e4156d9985e7df8446c6a73b9708e165e30"
+  },
+  "ch0a030ed73550489a6cf95bdd8d09a426c8f45a6a_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0a030ed73550489a6cf95bdd8d09a426c8f45a6a/task_3_role_assets.json",
+    "sha256": "559569fcfff38bad0056900b31fb7465b6dc7b87254df70af37e847cd085ab90",
+    "size": 1737555,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/0ae4ec24dfa0209e56628fce7b255ff7b011c1a8"
+  },
+  "ch0a030ed73550489a6cf95bdd8d09a426c8f45a6a_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0a030ed73550489a6cf95bdd8d09a426c8f45a6a/task_3_single_turn.json",
+    "sha256": "220848f40ad472693ea6ef8b6038762736b1f13e61f91ab8a4b816f34114a141",
+    "size": 127217,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/9798c05b45b586c19720b31f776fa6d6ca28b758"
+  },
+  "ch0b3b18b813e9ce3dcea7e660ab062e79e2637aab_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0b3b18b813e9ce3dcea7e660ab062e79e2637aab/task_1_reference_state_update.json",
+    "sha256": "62d1899f5c5f20b588d84ffd81d85712aeef7fade464aba693a097c9300523a4",
+    "size": 97279,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/a5eb99c02c3385c85241c480316af2e7c4e2955f"
+  },
+  "ch0b3b18b813e9ce3dcea7e660ab062e79e2637aab_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0b3b18b813e9ce3dcea7e660ab062e79e2637aab/task_3_role_assets.json",
+    "sha256": "5a9abd693326c294480158a20570811c890765ff73957f5cfd01e680f2b0e3d4",
+    "size": 1557621,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/197761a216c0f99cff2ea81be3e691908812307d"
+  },
+  "ch0b3b18b813e9ce3dcea7e660ab062e79e2637aab_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0b3b18b813e9ce3dcea7e660ab062e79e2637aab/task_3_single_turn.json",
+    "sha256": "bea08590d03bce95b514c127aa02ec3284f416fac9c2a061852d9be7c70c92aa",
+    "size": 79758,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/424ee2d81af1aa19a833949e5134dc2d4b054e65"
+  },
+  "ch0c733d3c1e5b335c7a44a0c18d42e0b8ec40a841_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0c733d3c1e5b335c7a44a0c18d42e0b8ec40a841/task_1_reference_state_update.json",
+    "sha256": "5484e8fa71fd4a1e818179967b97cb767ae86cadd73a16cfa676d3e5cd4052c3",
+    "size": 54573,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/39c006ddff2e317580f10bd80beb0f315f8eaff1"
+  },
+  "ch0c733d3c1e5b335c7a44a0c18d42e0b8ec40a841_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0c733d3c1e5b335c7a44a0c18d42e0b8ec40a841/task_3_role_assets.json",
+    "sha256": "1a1794c64d130ee4cc577fbf5bd94b214a9e3bb2e2561f76ce773cf778957681",
+    "size": 205405,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/fb1eb382fbe4683fa0687a702ed770593b438e46"
+  },
+  "ch0c733d3c1e5b335c7a44a0c18d42e0b8ec40a841_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch0c733d3c1e5b335c7a44a0c18d42e0b8ec40a841/task_3_single_turn.json",
+    "sha256": "1cc9bd9b6dad0d7d8a390135300fb7d30b4414f017287e17fed69882fc5c5cbe",
+    "size": 40330,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/808e2ccd2a08650f80d1079666f565aa88968651"
+  },
+  "ch232d9fa92b0f7586b39d9a6beb75dc2827489ed3_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch232d9fa92b0f7586b39d9a6beb75dc2827489ed3/task_1_reference_state_update.json",
+    "sha256": "2ae86549795ee45b2c5b5f9efe6d9497c30a5c5728371e60dfe3ee2880014cbb",
+    "size": 99437,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/27271de60afeff0980f65feae6e88bc0d7c7afd4"
+  },
+  "ch232d9fa92b0f7586b39d9a6beb75dc2827489ed3_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch232d9fa92b0f7586b39d9a6beb75dc2827489ed3/task_3_role_assets.json",
+    "sha256": "56e37132003c0d5ea0260d0458339e5e86e097b2f61700344a6979d9fb40e7be",
+    "size": 1224581,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/05ffbd377460aa00b41884c2b22cc045d59d8fe3"
+  },
+  "ch232d9fa92b0f7586b39d9a6beb75dc2827489ed3_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch232d9fa92b0f7586b39d9a6beb75dc2827489ed3/task_3_single_turn.json",
+    "sha256": "80526ffbd631c1b161ca47b4183d7824ef06bc2ce76f6d26c3ac2fac3c0e7de7",
+    "size": 74310,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/e49b8cadaed9ec3a6cf80973b545eae95f8d41f6"
+  },
+  "ch264d4181722e2f969e974d0f57ae7dea83d4bef4_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch264d4181722e2f969e974d0f57ae7dea83d4bef4/task_1_reference_state_update.json",
+    "sha256": "31c36b489a51837fedeb952f603e7181c2efa8783ddda56b37edfa26b3a20ca5",
+    "size": 96451,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/c7f74592dbf2ea6aecb2a3e474c9cabd428892fd"
+  },
+  "ch264d4181722e2f969e974d0f57ae7dea83d4bef4_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch264d4181722e2f969e974d0f57ae7dea83d4bef4/task_3_role_assets.json",
+    "sha256": "2bc5e476495173de69b39ba5cfb7ff6ce2d6fd1184133f09f775236513d51b0c",
+    "size": 1238709,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/93a9d862df111bf1fdc7dbffb0e38b7da03ffd83"
+  },
+  "ch264d4181722e2f969e974d0f57ae7dea83d4bef4_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch264d4181722e2f969e974d0f57ae7dea83d4bef4/task_3_single_turn.json",
+    "sha256": "5cb0983f21038882886c97312ca78bfe6d31781f007f1b5627799da124bc5b59",
+    "size": 67254,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/12ff54c43ab12595b74ccebe642ef7c2334e8927"
+  },
+  "ch28bd3f170039ebe85275b2d5a4d26c1bb8c8f2f0_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch28bd3f170039ebe85275b2d5a4d26c1bb8c8f2f0/task_1_reference_state_update.json",
+    "sha256": "8a25d22d7ffc2a3ddff32c39d542b8146f6cbe7494f9487e644c08aa66cba93f",
+    "size": 94670,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/e45eb12676301a366860b52f594d8749868420f7"
+  },
+  "ch28bd3f170039ebe85275b2d5a4d26c1bb8c8f2f0_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch28bd3f170039ebe85275b2d5a4d26c1bb8c8f2f0/task_3_role_assets.json",
+    "sha256": "e713f3715b30b4e6e5bbaadaadac1d3e410727b6be9388506847747f46b28f26",
+    "size": 697618,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/8f4b28d48e5b447dd744ab87cbf98d0c44bd0b2e"
+  },
+  "ch28bd3f170039ebe85275b2d5a4d26c1bb8c8f2f0_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch28bd3f170039ebe85275b2d5a4d26c1bb8c8f2f0/task_3_single_turn.json",
+    "sha256": "9eddc35945883a8d5ae27c72b324a5999bb17fe5baada041cbeb5549ed0a3c4f",
+    "size": 57116,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/b9dc91cfdb7cdb69b94dd50db879d5f3712aeab1"
+  },
+  "ch2900df1120653869ea00145a6edac6585a0c942f_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch2900df1120653869ea00145a6edac6585a0c942f/task_1_reference_state_update.json",
+    "sha256": "481e83607629010247db33f66d0d97029a433a45cebf3fb83ec6f00c64168b58",
+    "size": 147142,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/9acd4ca22d1abde8448d32af67fa9c75f6a0cbee"
+  },
+  "ch2900df1120653869ea00145a6edac6585a0c942f_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch2900df1120653869ea00145a6edac6585a0c942f/task_3_role_assets.json",
+    "sha256": "59a0e970f5db3977966485d93789ce54296f9cd93a9aa1f1c5f8e800b798bb41",
+    "size": 1216524,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/96ceac0bff55d534abdd1b5f04f45bab13e37839"
+  },
+  "ch2900df1120653869ea00145a6edac6585a0c942f_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch2900df1120653869ea00145a6edac6585a0c942f/task_3_single_turn.json",
+    "sha256": "278fe6f12b66c332d9807c61089c7d6823ba7026d54e6a38ef9430a5fc8299c8",
+    "size": 173534,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/01d69fe263d1aef844f0ccbc85e36e787855b775"
+  },
+  "ch3a57b2f5c710ef650faa2af0210b76d702c456a7_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch3a57b2f5c710ef650faa2af0210b76d702c456a7/task_1_reference_state_update.json",
+    "sha256": "5e89872a1379f2160fbcf9d638e70e0c20e2667ed0c9b43e7448fcb0b87de7ba",
+    "size": 73167,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/e745ae7ce1feacbedbd6cab2e3a19c7cbc3c0833"
+  },
+  "ch3a57b2f5c710ef650faa2af0210b76d702c456a7_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch3a57b2f5c710ef650faa2af0210b76d702c456a7/task_3_role_assets.json",
+    "sha256": "2ed141d2c2d81e0fdfd5234a5e804510a2665af9ec64e94285ab29be5c329fbe",
+    "size": 1663216,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/68809e1bc88a5a5d4ec3feb4bf6c4650a894d2fd"
+  },
+  "ch3a57b2f5c710ef650faa2af0210b76d702c456a7_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch3a57b2f5c710ef650faa2af0210b76d702c456a7/task_3_single_turn.json",
+    "sha256": "c97b20f8a1a765294845072e74360a8e4fa78c1de685daa57a99e3894a37250c",
+    "size": 109037,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/8173771da6aae1d919b217c8275c43bc5228638a"
+  },
+  "ch3e4c8f9bd713a665352a147555ff68bf302935cf_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch3e4c8f9bd713a665352a147555ff68bf302935cf/task_1_reference_state_update.json",
+    "sha256": "361855f195b1cc543e96ebb11276387bbf2627f6cbdb12b00866f57d74dbcc7a",
+    "size": 19754,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/4ae22629bcfbf2e50fd52b24692feaee8c068b45"
+  },
+  "ch3e4c8f9bd713a665352a147555ff68bf302935cf_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch3e4c8f9bd713a665352a147555ff68bf302935cf/task_3_role_assets.json",
+    "sha256": "8d3a0b86d9a7fcd7461b29fcafb74cdfb215b4baa470fb84841e153f500cb5d3",
+    "size": 350737,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/dfa12068a16ad57a8b30b295234e155b3969e945"
+  },
+  "ch3e4c8f9bd713a665352a147555ff68bf302935cf_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch3e4c8f9bd713a665352a147555ff68bf302935cf/task_3_single_turn.json",
+    "sha256": "74e3a32b7f05f01c49b3e250f773123b17871e2297f9f7773eb51168e726164d",
+    "size": 25806,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/2f2984842139b2f987f88407e50f08bdc9ad89d3"
+  },
+  "ch48a3d3de9f887c24c526ff5db17160702612afcb_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch48a3d3de9f887c24c526ff5db17160702612afcb/task_1_reference_state_update.json",
+    "sha256": "cee5ae983a4f9a93470c2255aee7733437dab26c437580287295bd4adea7bb26",
+    "size": 96455,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/700041b64382fd8c8f457bf37063960c136ff642"
+  },
+  "ch48a3d3de9f887c24c526ff5db17160702612afcb_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch48a3d3de9f887c24c526ff5db17160702612afcb/task_3_role_assets.json",
+    "sha256": "6b7a2fe79786da114e8c652eeba73207067908cad9959b927afdfdd9a94c9927",
+    "size": 920564,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/9712bc47fde5033b94b6e07cc60deb0db0e6b5ed"
+  },
+  "ch48a3d3de9f887c24c526ff5db17160702612afcb_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch48a3d3de9f887c24c526ff5db17160702612afcb/task_3_single_turn.json",
+    "sha256": "3335413e35f7c3d2616c5d6cbc2de204322f604677044d03dd44a68059e84066",
+    "size": 63334,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/dc4dd6a643c782027a02f212b8bc97d525378a38"
+  },
+  "ch4d39a27d2dbb2057f23eff0c5ccbfc3501a343a3_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch4d39a27d2dbb2057f23eff0c5ccbfc3501a343a3/task_1_reference_state_update.json",
+    "sha256": "dadccfe3cfd99585215bb352badcd2d3da55da4cb0981e629c66deb15e59022d",
+    "size": 29560,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/6c4186f83e64b0ffef5f8e9e8c083d0a9d7a2ac4"
+  },
+  "ch4d39a27d2dbb2057f23eff0c5ccbfc3501a343a3_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch4d39a27d2dbb2057f23eff0c5ccbfc3501a343a3/task_3_role_assets.json",
+    "sha256": "babb49d45b9e148c692618e7761fbf623d221d5956f417a6c2d05a8aabe02025",
+    "size": 304638,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/643076c2b56bd459be42f615c08b7d5261312c84"
+  },
+  "ch4d39a27d2dbb2057f23eff0c5ccbfc3501a343a3_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch4d39a27d2dbb2057f23eff0c5ccbfc3501a343a3/task_3_single_turn.json",
+    "sha256": "e9411be9b9f3602b177392368f3411c79cc32ccbfc6fadbcf31ed3fea4f0060a",
+    "size": 43557,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/2c4dbf6d6cb2875363dd91cc79ca28af94b40e1f"
+  },
+  "ch554cfa228c483a7e64cb73bbc932dcb8415e69c3_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch554cfa228c483a7e64cb73bbc932dcb8415e69c3/task_1_reference_state_update.json",
+    "sha256": "36a6fa817511dabb604e359ed3f0e5eb1016722d9f289a898139109fd7475e82",
+    "size": 34121,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/522e71256427e53f0d9d4622bc3bd27211c415f4"
+  },
+  "ch554cfa228c483a7e64cb73bbc932dcb8415e69c3_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch554cfa228c483a7e64cb73bbc932dcb8415e69c3/task_3_role_assets.json",
+    "sha256": "c874ce8108a0731da75bae8e39d183aec76001b56e143e38d64e6622fe0d66c1",
+    "size": 757306,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/85fb194bc8cb3efb30df2adca92eac958da45cf5"
+  },
+  "ch554cfa228c483a7e64cb73bbc932dcb8415e69c3_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch554cfa228c483a7e64cb73bbc932dcb8415e69c3/task_3_single_turn.json",
+    "sha256": "ebcb2c09147a65467046964a074b4ce30bc1c1a32bbf32126fa270eff6077cec",
+    "size": 37146,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/9af53c6a879453f5d4715ea03ed0df4da5b2a10e"
+  },
+  "ch65a92838a9e782e6aae93c01ec0de618faca113f_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch65a92838a9e782e6aae93c01ec0de618faca113f/task_1_reference_state_update.json",
+    "sha256": "cc56a9f5fd74575a45cceb789b3c56081d801a72c5a6067e382ea4eb99dab561",
+    "size": 53458,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/d16deb90ace5de71a93812b7480780b83907c3bd"
+  },
+  "ch65a92838a9e782e6aae93c01ec0de618faca113f_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch65a92838a9e782e6aae93c01ec0de618faca113f/task_3_role_assets.json",
+    "sha256": "af582c7cded1ce429bebf3619e4311cedb6930d988e73f66fc683ba8329dbfc0",
+    "size": 524297,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/a7bff28f549c2c1c7319e3e837d559beb789cf5d"
+  },
+  "ch65a92838a9e782e6aae93c01ec0de618faca113f_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch65a92838a9e782e6aae93c01ec0de618faca113f/task_3_single_turn.json",
+    "sha256": "cba6a5f446d5678ae4fd6b82a2250f69ce0d4828a6d12c23514489c3787389fb",
+    "size": 103948,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/e5f7402e284733ddcd29e9b3c265d227e591407a"
+  },
+  "ch6c733e4efe1ce5abf66b263d3cb3b9d6b0e66881_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch6c733e4efe1ce5abf66b263d3cb3b9d6b0e66881/task_1_reference_state_update.json",
+    "sha256": "48d4e6303ed68177bc388ba5ce1a52fbb33c137b0e9c3d7c3a002abc32f53a14",
+    "size": 109571,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/d36c246c2144eb7e134c3575c166985182bebe9b"
+  },
+  "ch6c733e4efe1ce5abf66b263d3cb3b9d6b0e66881_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch6c733e4efe1ce5abf66b263d3cb3b9d6b0e66881/task_3_role_assets.json",
+    "sha256": "5ecc58b65b2224e9f4b845681054519f06c6186f1195c1ba648fd6676cdc15e4",
+    "size": 1094109,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/72e335046d5636bda8f15d93c71b5e5fa1bf6acb"
+  },
+  "ch6c733e4efe1ce5abf66b263d3cb3b9d6b0e66881_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch6c733e4efe1ce5abf66b263d3cb3b9d6b0e66881/task_3_single_turn.json",
+    "sha256": "6ea845d279dab53eb36fee5b488e0d8c52d23dea079603369f519f8d441f8c9e",
+    "size": 83474,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/6a983369968ca6e22f8161a9f3019c8579b872dc"
+  },
+  "ch6d1d9f66a85adc2119804cfbe50dea12dba17fc3_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch6d1d9f66a85adc2119804cfbe50dea12dba17fc3/task_1_reference_state_update.json",
+    "sha256": "c57d83182f57d63794a49eaf7b5bcb2ac0326aa1eb1107c05041c86fc8219b67",
+    "size": 87277,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/b554db0070c6b48162598b00e54d4759bf836d23"
+  },
+  "ch6d1d9f66a85adc2119804cfbe50dea12dba17fc3_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch6d1d9f66a85adc2119804cfbe50dea12dba17fc3/task_3_role_assets.json",
+    "sha256": "efd93d5fbce8eeb62244bba7a8d28213e24ecc5467216451c59ef738ac2099b6",
+    "size": 759880,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/3c32599887fab1fd6fe1f36c34a6cd082dc327d3"
+  },
+  "ch6d1d9f66a85adc2119804cfbe50dea12dba17fc3_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch6d1d9f66a85adc2119804cfbe50dea12dba17fc3/task_3_single_turn.json",
+    "sha256": "e32b96974423956bac71af618ea23be36a8140df8312f7026c7d1aee4bd8a3d8",
+    "size": 62293,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/36db0c1a094bf970ed896e78b7e868fe4268baa2"
+  },
+  "ch73ecaf82fb8df861b68086928a68837ffe7b8836_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch73ecaf82fb8df861b68086928a68837ffe7b8836/task_1_reference_state_update.json",
+    "sha256": "5f2c80ec53f41be60ae7174ac8c5d4ee9a908a5c370eb721c0614fe40558ad58",
+    "size": 129176,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/87e2c6c34e6054cc9b59fd60e285a43cc4877b6e"
+  },
+  "ch73ecaf82fb8df861b68086928a68837ffe7b8836_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch73ecaf82fb8df861b68086928a68837ffe7b8836/task_3_role_assets.json",
+    "sha256": "b523b7f8eff8fde199802db396c80036248fdafee9ff7d987a3c2f50b28cffbe",
+    "size": 876758,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/f9d688a72e1caedccaa53ac314795908b9360c85"
+  },
+  "ch73ecaf82fb8df861b68086928a68837ffe7b8836_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch73ecaf82fb8df861b68086928a68837ffe7b8836/task_3_single_turn.json",
+    "sha256": "13ae0fecf84731bce68e8908339e0d874347d6a71b1e0bb7f6a47e522e2647ed",
+    "size": 73608,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/6422d19fddfc8e52802b4d9e3b52b6bc731b2ba2"
+  },
+  "ch7f2f1c3b1d9899f8dea12e1b14d136c1c64f0e8f_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch7f2f1c3b1d9899f8dea12e1b14d136c1c64f0e8f/task_1_reference_state_update.json",
+    "sha256": "a0f44f29b949a5d767ffa3f2f87bd03c72c895a31f9fc77240438da218c31cfb",
+    "size": 39709,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/0589fd2dc38ef58aad62cd61e4c742b9c47f4376"
+  },
+  "ch7f2f1c3b1d9899f8dea12e1b14d136c1c64f0e8f_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch7f2f1c3b1d9899f8dea12e1b14d136c1c64f0e8f/task_3_role_assets.json",
+    "sha256": "305e20e67697c0796f656dfe70e0af669a9aa264656f9d39e3dbffda0781ca33",
+    "size": 745504,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/cb3cff39f80f1c4d1b4c18d8b0e038907b010b5a"
+  },
+  "ch7f2f1c3b1d9899f8dea12e1b14d136c1c64f0e8f_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch7f2f1c3b1d9899f8dea12e1b14d136c1c64f0e8f/task_3_single_turn.json",
+    "sha256": "07a554d146bcaf42507c8dcec94ec6677b2ba6c721261746aa5149f95cfea431",
+    "size": 58788,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/e741e8538aa4f044e343e261651bd49f44a7c77b"
+  },
+  "ch8606bf8817d260b5a5068017192d58bcb3968160_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch8606bf8817d260b5a5068017192d58bcb3968160/task_1_reference_state_update.json",
+    "sha256": "c026ef66a992bed3313e77ccacd32fe2e77d9eb6e049518519fe08489300c75e",
+    "size": 22959,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/8c2d140db7a72a4c00bccb7bf8b04c414f558bfb"
+  },
+  "ch8606bf8817d260b5a5068017192d58bcb3968160_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch8606bf8817d260b5a5068017192d58bcb3968160/task_3_role_assets.json",
+    "sha256": "d8d26ef985c6d45bfb7d60b72194198ce3bf14d03bb39eb2ab25e9a9de85e996",
+    "size": 784898,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/3240f846df484e9f334ad3eb70d8588d41946860"
+  },
+  "ch8606bf8817d260b5a5068017192d58bcb3968160_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch8606bf8817d260b5a5068017192d58bcb3968160/task_3_single_turn.json",
+    "sha256": "8aee6a49299603a9ca9e50827316a75fecce4d0505219976337f81726c48e978",
+    "size": 35762,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/36b545e0c90cdee3b0c71894601251f9ae895066"
+  },
+  "ch89a645353ab1034f9c3cf6f0e52cb1d825a383d8_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch89a645353ab1034f9c3cf6f0e52cb1d825a383d8/task_1_reference_state_update.json",
+    "sha256": "78aa2088b7d23f2bc804c30ab7fa5ba4797af5b95d835bd24df4fef7fbf74455",
+    "size": 62995,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/bb653769b77c80eda07d3a124c425e99a98ade8d"
+  },
+  "ch89a645353ab1034f9c3cf6f0e52cb1d825a383d8_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch89a645353ab1034f9c3cf6f0e52cb1d825a383d8/task_3_role_assets.json",
+    "sha256": "3a517f8f44a2497e4d13775cd4b903929b3becbf00d81a6909e293eaddb967e1",
+    "size": 792194,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/babaf5dd52fe707db22caf385c1e285de63767fc"
+  },
+  "ch89a645353ab1034f9c3cf6f0e52cb1d825a383d8_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch89a645353ab1034f9c3cf6f0e52cb1d825a383d8/task_3_single_turn.json",
+    "sha256": "4bd3d140d49620acfcf372da407f97253368a797c616786a9d3a6a02d75392fe",
+    "size": 56650,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/1bedfb4f7b96c92e7aa0a6022b11dba50580c0e5"
+  },
+  "ch8a8ced6eb92fd22eb399f04e3dc5091bc76fb001_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch8a8ced6eb92fd22eb399f04e3dc5091bc76fb001/task_1_reference_state_update.json",
+    "sha256": "d981ab676c66bbd4e2b7492a4ceb0bf1346d6ac394b2a625a78551b1de370c2d",
+    "size": 74267,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/c0883cbde286f229c7f7ebcceeb063ecfa97bfc8"
+  },
+  "ch8a8ced6eb92fd22eb399f04e3dc5091bc76fb001_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch8a8ced6eb92fd22eb399f04e3dc5091bc76fb001/task_3_role_assets.json",
+    "sha256": "1a1deb44686586b3ba89e73a382cdf1f793197a93964835637183c2e2d3a3b74",
+    "size": 916144,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/06f347986f4bdaf424c804fc9b129983d7ad9dc0"
+  },
+  "ch8a8ced6eb92fd22eb399f04e3dc5091bc76fb001_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch8a8ced6eb92fd22eb399f04e3dc5091bc76fb001/task_3_single_turn.json",
+    "sha256": "12bb3812cb433874713ee8393277ace8c37fff21b268efee9a08500da1adeb70",
+    "size": 73058,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/ab03c5bc1e77d7436743c358a10328f22d876d99"
+  },
+  "ch9c01ad091190fa199992e11c4db3753ed009c3b3_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch9c01ad091190fa199992e11c4db3753ed009c3b3/task_1_reference_state_update.json",
+    "sha256": "a26ff70a461b8352ade71315da45d330e6c8bede5e42b3d449f37f5cec90f566",
+    "size": 65404,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/441f4005ce607279d0385efa687e281bf19e5b6e"
+  },
+  "ch9c01ad091190fa199992e11c4db3753ed009c3b3_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch9c01ad091190fa199992e11c4db3753ed009c3b3/task_3_role_assets.json",
+    "sha256": "d7e68131eca6d9c6790c825fb601dd2aca4d8df8802803a677dc36b61ff738ee",
+    "size": 1026583,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/0618806fd02ca057166dec2cc7cdf90d93d85489"
+  },
+  "ch9c01ad091190fa199992e11c4db3753ed009c3b3_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/ch9c01ad091190fa199992e11c4db3753ed009c3b3/task_3_single_turn.json",
+    "sha256": "73fa879d6eb60fe6032c54d70d4412977323c3c89ed548833e4316b2cbdd0148",
+    "size": 58877,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/89d639dce819247fa1514437f3ec1398f731f477"
+  },
+  "cha6a614a1901d587ca47bfaad01e2091c55ef0410_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/cha6a614a1901d587ca47bfaad01e2091c55ef0410/task_1_reference_state_update.json",
+    "sha256": "9043f38c55a7a1a1bf6c9e1db314dbe6f095701fa27268bce14fa1cb7f6daeb7",
+    "size": 56852,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/07579e85879dae94f9f844a4bd391b337a4a2569"
+  },
+  "cha6a614a1901d587ca47bfaad01e2091c55ef0410_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/cha6a614a1901d587ca47bfaad01e2091c55ef0410/task_3_role_assets.json",
+    "sha256": "44bb503bf51d3a3b545b712459a89fb27c730265280213494e9a26f0b69a7e36",
+    "size": 416028,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/092c40e12877b5122656fc30e42464baa6d53ca7"
+  },
+  "cha6a614a1901d587ca47bfaad01e2091c55ef0410_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/cha6a614a1901d587ca47bfaad01e2091c55ef0410/task_3_single_turn.json",
+    "sha256": "6d17aa6ad0158dbbd0531ff6de9b92f0d591e1ff898e78fe2aa60a98f91c8327",
+    "size": 41013,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/744973fbe038c593cb9b87938430231a07d4b26d"
+  },
+  "cha9b2e0b377b122037bc5bcbe4ed13155ee1ea4dd_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/cha9b2e0b377b122037bc5bcbe4ed13155ee1ea4dd/task_1_reference_state_update.json",
+    "sha256": "1cbbd2a08c6e041ac503a791025d8588b2368fec72276129d712ceb15fec4a35",
+    "size": 91021,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/f19b8c2218c57e10a7ac20f65cec04a3ab887460"
+  },
+  "cha9b2e0b377b122037bc5bcbe4ed13155ee1ea4dd_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/cha9b2e0b377b122037bc5bcbe4ed13155ee1ea4dd/task_3_role_assets.json",
+    "sha256": "3ec785c6b6d7429e041d2f3beee29b85435cc415952b1516861c764c43569835",
+    "size": 1248136,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/d2a2a3d231003eb1629aff2c4c1e5d9b62cf956b"
+  },
+  "cha9b2e0b377b122037bc5bcbe4ed13155ee1ea4dd_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/cha9b2e0b377b122037bc5bcbe4ed13155ee1ea4dd/task_3_single_turn.json",
+    "sha256": "bd46f85dda8fde04f7acd07794e1f4c96832d84d4901a872c57216a8ed1c4364",
+    "size": 52301,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/68ee5434f1d8a432d57e36e58792afeddf8bdb3c"
+  },
+  "chad83aa5c1d76c9068cb7f2693704827931d91b36_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chad83aa5c1d76c9068cb7f2693704827931d91b36/task_1_reference_state_update.json",
+    "sha256": "7ae9c44afd1a29bcbe8a36cf07fc73faecf5706d940bd467b91bd0dcc13f662a",
+    "size": 90236,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/73e2bd7aeb92d65061dc1ecd54eaaae517fffd86"
+  },
+  "chad83aa5c1d76c9068cb7f2693704827931d91b36_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chad83aa5c1d76c9068cb7f2693704827931d91b36/task_3_role_assets.json",
+    "sha256": "e9089e39a87413be52b989cbb479ae364e50e97653dc7445a3540b423edcad66",
+    "size": 594389,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/c250254bc33d931e0f38c016b96fecbeeae312c4"
+  },
+  "chad83aa5c1d76c9068cb7f2693704827931d91b36_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chad83aa5c1d76c9068cb7f2693704827931d91b36/task_3_single_turn.json",
+    "sha256": "a7ec436207f471e362a47d3ca77bfd4036ff93c72a7ba131663c8709f0c0665a",
+    "size": 48860,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/36d4f8537fa5ceeab7851651be669c55f664300c"
+  },
+  "chae00e2dc4c421582cf30f3c1560de30f5db40b72_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chae00e2dc4c421582cf30f3c1560de30f5db40b72/task_1_reference_state_update.json",
+    "sha256": "4eee87f909676c918aa9b744f805ae884802c1d712ae4206890abe2ec6e5aa3b",
+    "size": 68798,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/f77921ebf341563044f2c0ea6cc8eda32bab9124"
+  },
+  "chae00e2dc4c421582cf30f3c1560de30f5db40b72_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chae00e2dc4c421582cf30f3c1560de30f5db40b72/task_3_role_assets.json",
+    "sha256": "703d6b0564e66e76835d3ebde4fc2c3af2bfc47ad882c618835da36fb04a103f",
+    "size": 1621632,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/5eccbe6b6ca60828cf07151f73bd17192b490ff5"
+  },
+  "chae00e2dc4c421582cf30f3c1560de30f5db40b72_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chae00e2dc4c421582cf30f3c1560de30f5db40b72/task_3_single_turn.json",
+    "sha256": "ce3b080e910dcaf4bf666171f584bba17f8211f107fdb488d949dbedd3f3e44e",
+    "size": 63664,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/61e5c7a8da741d01d0de53c0a66639c0240ebe4f"
+  },
+  "chb23b5d80b64a100b58872d47658af25d2191f4cd_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chb23b5d80b64a100b58872d47658af25d2191f4cd/task_1_reference_state_update.json",
+    "sha256": "229268658aa9417a84028c7306e17a82f81139050c96a37371be456d109ab340",
+    "size": 92604,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/27d11decb12150e28daab507d60bd919debfddbb"
+  },
+  "chb23b5d80b64a100b58872d47658af25d2191f4cd_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chb23b5d80b64a100b58872d47658af25d2191f4cd/task_3_role_assets.json",
+    "sha256": "6b3b4ad226d14f0de2595001bdf8b318973f5e932847e9d872c373592eb781c6",
+    "size": 1298231,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/de8b02c32cfe187512068e31190b23e998d89c8e"
+  },
+  "chb23b5d80b64a100b58872d47658af25d2191f4cd_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chb23b5d80b64a100b58872d47658af25d2191f4cd/task_3_single_turn.json",
+    "sha256": "ceaab1ce6f91384a31d783305b54b93897bd7daafa63760b0de50820c260b456",
+    "size": 95802,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/2f80d8c3b26addc1189b44bcc0231de8ae8d2f24"
+  },
+  "chb8e00f0278050f26b72df848231e592f51534361_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chb8e00f0278050f26b72df848231e592f51534361/task_1_reference_state_update.json",
+    "sha256": "bd079bb7c5e489b1b01af38ac5e866be4eecaf4d5174525e6e05b1fc6c34ae8e",
+    "size": 24768,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/8c5b1b908e8d38947a5e8b128e99a5a237e3819b"
+  },
+  "chb8e00f0278050f26b72df848231e592f51534361_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chb8e00f0278050f26b72df848231e592f51534361/task_3_role_assets.json",
+    "sha256": "fd0856c8a6601ac913fa08042fdf4c6f4ebedb0c54e544056f055255e46ff899",
+    "size": 277319,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/afb417de40ff158e93687f536eef4c59d64e2c68"
+  },
+  "chb8e00f0278050f26b72df848231e592f51534361_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chb8e00f0278050f26b72df848231e592f51534361/task_3_single_turn.json",
+    "sha256": "166c94f3da4619d788fdc52116ea2c49eefc9653e0bc4e264236066cba138e5e",
+    "size": 25270,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/e04b1cc717c2d9d94da0f07f28b7934df86b57f5"
+  },
+  "chc287cf500dba3fdc512a55d138da55aa1b4d72c5_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc287cf500dba3fdc512a55d138da55aa1b4d72c5/task_1_reference_state_update.json",
+    "sha256": "7c99ca55601be9e8af0fc070523b6e47de00bcf9dda6b539b345b7a1ff4bec4b",
+    "size": 93787,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/0afadb2f831ef961cf502e626f6c0c0cb4fd06f1"
+  },
+  "chc287cf500dba3fdc512a55d138da55aa1b4d72c5_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc287cf500dba3fdc512a55d138da55aa1b4d72c5/task_3_role_assets.json",
+    "sha256": "646588eda029d816a8ae7a9a30c69b6c5af12bfd89a577d94ab478aa0855e4f3",
+    "size": 912641,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/59a522586c9117637ef4b249d88b62b79273de0c"
+  },
+  "chc287cf500dba3fdc512a55d138da55aa1b4d72c5_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc287cf500dba3fdc512a55d138da55aa1b4d72c5/task_3_single_turn.json",
+    "sha256": "4821813acfccf8b2cbcda366dc09774785c0e6b34c4fe423462305a3612cda17",
+    "size": 64898,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/6bc58557c9faa59b4bf35a60bb8c02470cb020ba"
+  },
+  "chc2f31bb0076a9af2ee30ece37559865c58b9b2ad_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc2f31bb0076a9af2ee30ece37559865c58b9b2ad/task_1_reference_state_update.json",
+    "sha256": "5b0da9b8aa9c29997a9909846734aa7e5784ef9a1f442194e5abe9263d71a3cb",
+    "size": 99037,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/977769ad5ca825ac389df7c30dcdf36b21e4ae60"
+  },
+  "chc2f31bb0076a9af2ee30ece37559865c58b9b2ad_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc2f31bb0076a9af2ee30ece37559865c58b9b2ad/task_3_role_assets.json",
+    "sha256": "33e5704bc67dd836650a0deaec9ac0496128ba12ab20bca171265b4df6143428",
+    "size": 1698806,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/e909d6738b358687fca525e8b1abbb857d819c59"
+  },
+  "chc2f31bb0076a9af2ee30ece37559865c58b9b2ad_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc2f31bb0076a9af2ee30ece37559865c58b9b2ad/task_3_single_turn.json",
+    "sha256": "6d092891bcccd88244bee3ae819107877980e82f10e4612384458f79bd146102",
+    "size": 96426,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/56c493c79e6f605d7f9501f1772288097c16713d"
+  },
+  "chc685e0cf677e155ba6bb8fdee80921a141fe8db3_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc685e0cf677e155ba6bb8fdee80921a141fe8db3/task_1_reference_state_update.json",
+    "sha256": "da11053855ea9c0e332b44aa46dd087821d30cdbc5d81832b1cc4738630dca8c",
+    "size": 102565,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/4797ff82e4b9e1ce748eb9e096b1ed83a7708202"
+  },
+  "chc685e0cf677e155ba6bb8fdee80921a141fe8db3_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc685e0cf677e155ba6bb8fdee80921a141fe8db3/task_3_role_assets.json",
+    "sha256": "f6154354a13ab257dc1895cbcbdf474a3f913365bfeaa526c390a478f02b2d4a",
+    "size": 1030888,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/3ce17bf47d84c050c30c7b966baea3232456545c"
+  },
+  "chc685e0cf677e155ba6bb8fdee80921a141fe8db3_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc685e0cf677e155ba6bb8fdee80921a141fe8db3/task_3_single_turn.json",
+    "sha256": "0a0136c15320234273080ed6f3343407598009c7058cd0a4eb9bba85a7e55c37",
+    "size": 50979,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/20a438186784f00dfed9bb26a0a6c21522ec699f"
+  },
+  "chc8ef1e21bbf697c997957ec09a27524aaf059edf_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc8ef1e21bbf697c997957ec09a27524aaf059edf/task_1_reference_state_update.json",
+    "sha256": "d401e4f21410416217620008f7f3b107dd2d1f99f47847179d0f30aa1e5a1651",
+    "size": 98301,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/5ce46ec790b45fd47ef89018b90af4ef0d94db35"
+  },
+  "chc8ef1e21bbf697c997957ec09a27524aaf059edf_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc8ef1e21bbf697c997957ec09a27524aaf059edf/task_3_role_assets.json",
+    "sha256": "6d92acac3bbdb68427d622f027daed0253c6bb566c69fdabe0f2621cfa2efd2d",
+    "size": 504986,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/0354e0f5d1ec1d71ef5f16e3da9e56e3e842f254"
+  },
+  "chc8ef1e21bbf697c997957ec09a27524aaf059edf_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc8ef1e21bbf697c997957ec09a27524aaf059edf/task_3_single_turn.json",
+    "sha256": "2f8630bb01239adfc4b43eb8daec9a78527330de48b1ea2cf42284aed314b89e",
+    "size": 69688,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/fec68a9f21865060e2fcd8ff3a3d5e8f4fa30842"
+  },
+  "chc95f46bf2d0ae423702d26a7fcbe510f620879ce_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc95f46bf2d0ae423702d26a7fcbe510f620879ce/task_1_reference_state_update.json",
+    "sha256": "f889ab59395db429d707bdfc0ab4ef4c671d328f3116e903c4030184a0bd2ef0",
+    "size": 70239,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/4436e2d140195f11c717396f5e952685f9fbc193"
+  },
+  "chc95f46bf2d0ae423702d26a7fcbe510f620879ce_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc95f46bf2d0ae423702d26a7fcbe510f620879ce/task_3_role_assets.json",
+    "sha256": "7520bfe0522ded9c56f64955578b4e865c7985335bb25ea48ef5c9b4a09bf1fc",
+    "size": 669564,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/14182787d998e883f92a7d7a877d2afb7f7521e2"
+  },
+  "chc95f46bf2d0ae423702d26a7fcbe510f620879ce_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chc95f46bf2d0ae423702d26a7fcbe510f620879ce/task_3_single_turn.json",
+    "sha256": "602b710a51453f000b5f4f9c379483f2db77024df43ed73c083c9f69ebb76d46",
+    "size": 46252,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/649464567f8dd1f64769f1bff6db476c7c9a0286"
+  },
+  "chd402648d2a03c186ae42765c5c33fee162b110b5_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chd402648d2a03c186ae42765c5c33fee162b110b5/task_1_reference_state_update.json",
+    "sha256": "dd2e1373c462fdda60f38e231647c68b4a05b8351ee335916f2b5edd0470dd75",
+    "size": 130748,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/5f0db61359e862c5684a96758ea55d0bd3b5d60e"
+  },
+  "chd402648d2a03c186ae42765c5c33fee162b110b5_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chd402648d2a03c186ae42765c5c33fee162b110b5/task_3_role_assets.json",
+    "sha256": "67b6c2b53f91851a9797bbc7cb2c371fe7a73ece347fb90e82e2eb4f9f28b34c",
+    "size": 867820,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/cc9ecd0f1577e0337a04594c0431a098fb4226f6"
+  },
+  "chd402648d2a03c186ae42765c5c33fee162b110b5_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chd402648d2a03c186ae42765c5c33fee162b110b5/task_3_single_turn.json",
+    "sha256": "87345edd7df81411a699fa537609d2c9dc6dcd85c47b321cdcbccbe5f991072c",
+    "size": 118990,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/b2b4a7da7c6bd10ddd73692a7e29c6c45baa56e8"
+  },
+  "chdd7e4ae2272bbacd475645b1e574deb4eb829567_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chdd7e4ae2272bbacd475645b1e574deb4eb829567/task_1_reference_state_update.json",
+    "sha256": "ea4a3b11a84afe329265c952c0aa04b500649e8a9e40eb5bc04d25380bca3ee5",
+    "size": 131409,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/7d47e6a923121a335bec487016d585e5937a5458"
+  },
+  "chdd7e4ae2272bbacd475645b1e574deb4eb829567_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chdd7e4ae2272bbacd475645b1e574deb4eb829567/task_3_role_assets.json",
+    "sha256": "c52e2b8f1b010e243165ec0a8ef9ddc081d295d985b6858e71155e639ee9fe97",
+    "size": 638066,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/81d55e7e7a19e250915509166f9b3a968dae4bea"
+  },
+  "chdd7e4ae2272bbacd475645b1e574deb4eb829567_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chdd7e4ae2272bbacd475645b1e574deb4eb829567/task_3_single_turn.json",
+    "sha256": "2db8546184e26d16270e1e4a27efa28e2078b04af71517e83568652fd1b34ed3",
+    "size": 92849,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/a6a8b57a566943968169ee5333ae44de9cb49174"
+  },
+  "che261d398714901ce9e34d79269f6c07c1b54c65f_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/che261d398714901ce9e34d79269f6c07c1b54c65f/task_1_reference_state_update.json",
+    "sha256": "4a12e245cf1bbc97140942198c6c2caf2670653ed674aaeda5580932392f8578",
+    "size": 117218,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/fa587bf5a5f7e18c4dbae3940d891d16d65f774f"
+  },
+  "che261d398714901ce9e34d79269f6c07c1b54c65f_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/che261d398714901ce9e34d79269f6c07c1b54c65f/task_3_role_assets.json",
+    "sha256": "8c74885e99961d23fe9d2c74bc922f6730d6d1f654b4b663da2bf122895d3e86",
+    "size": 900091,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/a11372252ebf0047e36cca6ee1a13e6dc79b3979"
+  },
+  "che261d398714901ce9e34d79269f6c07c1b54c65f_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/che261d398714901ce9e34d79269f6c07c1b54c65f/task_3_single_turn.json",
+    "sha256": "7d361aec62846d2f3a4a63df379e8ed450b5403f81775a9306043cb3a428d66b",
+    "size": 52100,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/49733daee5e61d70811f71629e1318d5e1fa823e"
+  },
+  "che5a4fc62d8f770710a95c6990e35c81c42866aa6_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/che5a4fc62d8f770710a95c6990e35c81c42866aa6/task_1_reference_state_update.json",
+    "sha256": "9825b1955a0685a03823568ba1e1b226f2e29fe44c6e32ce9678e40702a63a11",
+    "size": 92105,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/38f7616dfb530353579b8b522a11f301b12e1203"
+  },
+  "che5a4fc62d8f770710a95c6990e35c81c42866aa6_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/che5a4fc62d8f770710a95c6990e35c81c42866aa6/task_3_role_assets.json",
+    "sha256": "b6dbb09997934e241afedc04644f28b2f58569eb45834f29c2a621691cd74b5d",
+    "size": 805653,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/4df4c578d5fbbf34d4eadaf39d7ba8c597259581"
+  },
+  "che5a4fc62d8f770710a95c6990e35c81c42866aa6_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/che5a4fc62d8f770710a95c6990e35c81c42866aa6/task_3_single_turn.json",
+    "sha256": "8317f770a260d26409172358df0d0c7814752d3d1fd3b7b0f2900fd1c113cd20",
+    "size": 53286,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/06019d76c391ff6fbb55105747082b9ee6a5f74d"
+  },
+  "chec4732423c118aa09eb74002dbdbd703a266b0cc_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chec4732423c118aa09eb74002dbdbd703a266b0cc/task_1_reference_state_update.json",
+    "sha256": "d911bb08d602f7693222a3b79ad36373976a306a77755da11c3f7cb9d5deb34e",
+    "size": 61547,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/9c3af0c0b9796b4843c32affc9214e3c8dcc1a6f"
+  },
+  "chec4732423c118aa09eb74002dbdbd703a266b0cc_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chec4732423c118aa09eb74002dbdbd703a266b0cc/task_3_role_assets.json",
+    "sha256": "2a1c7aeb1644c05952de65b3eecf4b8160b9c95f22171cfe85773dce4ec02fec",
+    "size": 702079,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/978ad908b500e8572822f4805ec543c7bae33776"
+  },
+  "chec4732423c118aa09eb74002dbdbd703a266b0cc_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chec4732423c118aa09eb74002dbdbd703a266b0cc/task_3_single_turn.json",
+    "sha256": "4488061d4d86981d998458ba7bcd4b50488e4eb4afbe3f1f50123b38f1b9dbb4",
+    "size": 38020,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/fa2c45f0c642df9c3f72e072cd70d554bd415af9"
+  },
+  "chf32a77e1d4c1d385b707ddbcb565ff3d2d4cce3c_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chf32a77e1d4c1d385b707ddbcb565ff3d2d4cce3c/task_1_reference_state_update.json",
+    "sha256": "87b47a9d27b71d7fb4e38d4da23a9567df9d45470087099f1bc6a3dbb9aa8ef3",
+    "size": 93410,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/36317d15ab88fbe805f176e658e645c193ba0116"
+  },
+  "chf32a77e1d4c1d385b707ddbcb565ff3d2d4cce3c_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chf32a77e1d4c1d385b707ddbcb565ff3d2d4cce3c/task_3_role_assets.json",
+    "sha256": "a887d19910e6eba8977571fa9782d42b7d929d4759a5fdc63e74deb4411febca",
+    "size": 516137,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/818a5c4316d3cf8cbcdaa956c68a67be7c93a789"
+  },
+  "chf32a77e1d4c1d385b707ddbcb565ff3d2d4cce3c_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chf32a77e1d4c1d385b707ddbcb565ff3d2d4cce3c/task_3_single_turn.json",
+    "sha256": "32922a175e538e1653b0ddbd668f1da1092f795250d976e3331a27be3d8734df",
+    "size": 75052,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/a2edb64459286daac0c2c36c90c5a5dcc04b034f"
+  },
+  "chf4bc38ad92a58a87e8b51efe2214e53d0e6b2e96_task_1_reference_state_update.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chf4bc38ad92a58a87e8b51efe2214e53d0e6b2e96/task_1_reference_state_update.json",
+    "sha256": "e72300816fe8c850e414557d88a5527d602728541651995cd5cd07adae4b275f",
+    "size": 67539,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/0e189b68e514f6be780a23c133119ec9bdc7390a"
+  },
+  "chf4bc38ad92a58a87e8b51efe2214e53d0e6b2e96_task_3_role_assets.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chf4bc38ad92a58a87e8b51efe2214e53d0e6b2e96/task_3_role_assets.json",
+    "sha256": "3aa5304548a3a6ea69d8de197661e49fcb630a5b2e6406cf804737d20f90de08",
+    "size": 769180,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/96d0fbe609257547e5540ad16396e42d9ff67c13"
+  },
+  "chf4bc38ad92a58a87e8b51efe2214e53d0e6b2e96_task_3_single_turn.json": {
+    "url": "https://raw.githubusercontent.com/roytian1992/STAGE_v0/809ea665783879da77f4f30bf7f5be771525f514/STAGE/Chinese/chf4bc38ad92a58a87e8b51efe2214e53d0e6b2e96/task_3_single_turn.json",
+    "sha256": "7358ce302a6646640519336f1187a782fefd74214374410716c54083c13e7c96",
+    "size": 41117,
+    "github_blob": "https://api.github.com/repos/roytian1992/STAGE_v0/git/blobs/6306e29265242d17e30096cae783d95b7e9382e4"
+  }
+}

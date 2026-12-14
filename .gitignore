@@ -56,3 +56,9 @@ venv/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Local copies of research datasets and outputs, including at the repository root.
+local-corpus/
+recheck/
+NarrativeLoop/outputs/
+NarrativeLoop/predictions*.csv
